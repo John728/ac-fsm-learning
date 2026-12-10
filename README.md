@@ -1,79 +1,105 @@
-# Assembly Calculus Finite-State Machine Learning (`ac-fsm-learning`)
+# Continual finite-state model learning with neuronal assemblies
 
-This repository contains reproducible simulations, Jupyter notebooks, and publication figures evaluating sequence representation and learning in the **Assembly Calculus (AC)** model of the brain.
+Start with **[paper.ipynb](paper.ipynb)**. It walks through the submitted paper's
+four-area model, parameters, lexicon and Figures 1–5, and writes PNG/PDF figures
+to `output/`. The notebook is committed with readable outputs.
 
-**2026-09-21 diagnostic update:** [Context removal and four-area experiments](CONTEXT_DIAGNOSIS.md) reports matched five-seed results, exact state collisions, a promising lower-plasticity configuration, and its longer-training limitation. It also flags provenance and interpretation issues in historical claims below; those claims should not be treated as revalidated by the new experiments.
+## What is reproducible
 
-The experiments investigate three core questions:
-1. How does complete-path state survival degrade as continuous sequence length increases in binary DFAs?
-2. Does finite-state capacity depend solely on total transition count $C = |Q||\Sigma|$, or does the factorisation between internal states $|Q|$ and alphabet size $|\Sigma|$ matter?
-3. Can an Assembly Calculus network represent natural phonetic sequences from the CMU Pronouncing Dictionary without intermediate state supervision and structurally reuse internal representations when acquiring new words?
+The original simulation scripts and raw result caches were excluded by the old
+`.gitignore` (`scripts/*`, `scripts`, `data`). They were absent from the checkout,
+Git history/objects and the local recycling bin checked on 10 December 2026.
 
----
+- **Default:** redraw the published figures from retained rounded aggregate
+  tables and displayed matrices. This reproduces the reported curves, not the
+  underlying simulations. Original figure assets remain alongside the summaries.
+- **Fresh simulations:** set `RUN_FRESH = True` in the notebook. The reconstructed
+  model executes capacity, independent extension, lexical extension and input
+  corruption experiments, including a frozen-core control. `PROFILE = "smoke"`
+  is a functional check; `"paper"` uses the submission's replication counts and
+  training budgets. These are new measurements; exact original graph generation,
+  seed schedules and some evaluation details are unavailable.
+- **Retained neuron IDs:** the notebook independently measures preservation in
+  five population recordings. These belong to a separate prefix-gated lexical
+  capture, not the missing raw data for every published figure.
 
-## Experiments & Notebooks
+Do not describe the default run as a fresh empirical reproduction. Do not use
+fresh reconstructed measurements to silently replace submission results.
 
-Each experiment is implemented as an independent, fully self-contained Jupyter notebook containing the underlying simulation code, quantitative evaluation tables, and embedded publication figures:
+## Install and run
 
-### 1. [Experiment 1: String Length and Total Path Accuracy](notebooks/01_string_length_and_path_accuracy.ipynb)
-- **Scientific Question**: Validates that an Assembly Calculus model ($N=5000, K=30, P=0.4, \beta=0.1$) can reliably learn and continuously execute binary DFAs ($|\Sigma|=2$) with balanced transition distributions.
-- **Protocol**: Evaluates unseen random symbol sequences through continuous string lengths $L \in \{10, 20, 40, 80, 160, 320, 640\}$ across $C \in \{40, 80, 120, 160\}$ transitions ($|Q| \in \{20, 40, 60, 80\}$ states), tested over 5 independent DFA graph seeds and 10 test strings per DFA.
-- **Key Finding**: For $C \le 120$ ($|Q| \le 60$), the network maintains 100% complete-path survival through $L=640$. At $C=160$ ($|Q|=80$), performance gradually degrades as string length increases (80.0% at $L=640$).
-- **Figure**: `figures/binary_dfa_path_survival.png`
+Python 3.11 or newer. Clone `pyac` alongside this repository and use commit
+`2ac1e3b` (recorded in `artifacts/provenance.json`). No public package release is
+assumed. From this directory:
 
-### 2. [Experiment 2: States versus Symbols at Fixed $C$](notebooks/02_states_versus_symbols_factorisation.ipynb)
-- **Scientific Question**: Determines whether AC memory capacity is symmetric across the state–alphabet decomposition at matched transition count $C = |Q||\Sigma|$.
-- **Protocol**: Holds total transition count constant across $C \in \{80, 120, 160\}$ while sweeping alphabet size $|\Sigma| \in \{2, 4, 8, 10, 20, 40\}$ and state count $|Q| = C / |\Sigma|$ across 5 paired DFA replicates.
-- **Key Finding**: Total transition count alone does not determine capacity; the factorisation is highly asymmetric. At $C=160$, the binary condition ($|Q|=80$) degrades to 80% survival at $L=640$, while every condition with $|\Sigma| \ge 4$ ($|Q| \le 40$) retains **100.0% complete-path survival**. Separation margins follow an inverted-U peaking at balanced factorisations ($|\Sigma| \approx 10, |Q| \approx 16$) around $\sim 0.70$–$0.72$.
-- **Figure**: `figures/factorisation_frontier_2panel.png`
-
-### 3. [Experiment 3: Phoneme Exploration and Structural Reuse](notebooks/03_phoneme_exploration_and_structural_reuse.ipynb)
-- **Scientific Question**: Evaluates whether an Assembly Calculus network can learn natural phoneme sequences without intermediate state labels, resolve terminal state collisions, and reuse internal prefix representations when learning extended words.
-- **Model Architecture**: 5 interconnected areas ($N=2000, K=30, P=0.2$):
-  - `symbol` (phoneme input assemblies)
-  - `transition` (binds symbol and state: $(I_{\sigma_t}, S_t) \rightarrow A_{t+1}$)
-  - `state` (emergent state assemblies via $A_{t+1} \rightarrow S_{t+1}$ and recurrent $S \rightarrow S$)
-  - `context` (memory reservoir driven by state and transition)
-  - `word` (target word assemblies clamped only at the final phoneme boundary)
-- **Vocabulary**: 28 base words (52 trie states, 51 transitions, 23 phonemes) + 8 held-out extension words (e.g. `campus` extending `camp`, `learning` extending `learn`).
-- **Key Finding**:
-  - **100.0% word recognition accuracy** (28/28 base words, 8/8 held-out words) with zero terminal collisions.
-  - **100.0% prefix state reuse**: existing prefix assemblies are replayed identically with plasticity disabled, requiring only missing suffix transitions to be learned, with zero catastrophic forgetting.
-- **Figures**: `figures/phoneme_trie_base_vs_extended.png`, `figures/campus_structural_reuse_before_after.png`
-
----
-
-## Repository Structure
-
-```
-├── data/
-│   ├── cmudict.dict                       # Pinned CMU Pronouncing Dictionary snapshot
-│   ├── CMUDICT_LICENSE                    # Upstream CMUdict BSD license
-│   ├── binary_dfa_precomputed.json        # Precomputed replicate metrics for Exp 1
-│   └── fsm_factorisation_precomputed.json # Precomputed replicate metrics for Exp 2
-├── figures/
-│   ├── binary_dfa_path_survival.png
-│   ├── factorisation_frontier_2panel.png
-│   ├── phoneme_trie_base_vs_extended.png
-│   └── campus_structural_reuse_before_after.png
-├── notebooks/
-│   ├── 01_string_length_and_path_accuracy.ipynb
-│   ├── 02_states_versus_symbols_factorisation.ipynb
-│   └── 03_phoneme_exploration_and_structural_reuse.ipynb
-├── scripts/
-│   └── build_notebooks.py                 # Notebook generation script
-└── README.md
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ../pyac
+python -m pip install -r requirements.txt
+jupyter lab paper.ipynb
 ```
 
----
+Keep the notebook at the repository root. Run all cells in order. The default
+run requires no network or dictionary download and no model training. Fresh
+full runs are sequential and may take hours. Outputs stay in ignored `output/`;
+reference artifacts are never overwritten. The tested package versions
+for this cleanup are recorded in `artifacts/validation.json`; this is a tested
+configuration, not a cross-platform lockfile.
 
-## Running the Notebooks
+## Layout
 
-1. Ensure the Python environment has `pyac` available (at `../pyac/src` or installed).
-2. Start Jupyter:
-   ```bash
-   jupyter lab
-   # or
-   jupyter notebook
-   ```
-3. Open any of the three notebooks in `notebooks/` and execute all cells. Precomputed simulation caches in `data/` allow instantaneous execution and plot generation; each notebook includes a `RUN_FULL_SIMULATION = True` flag if full recomputation from scratch is desired.
+```text
+paper.ipynb            narrative, parameters, figures and experiment entry point
+model.py               four-area construction, training, decoding and metrics
+experiments.py         reconstructed experimental protocols
+plots.py               figure rendering from explicit data
+requirements.txt       notebook dependencies
+checks/                focused model/provenance checks
+artifacts/
+  published_summary.json  transcribed means, SDs and displayed matrices
+  lexicon.json            exact recovered 28+8 pronunciations
+  provenance.json         source hashes, pyac revision and known discrepancies
+  validation.json         checks actually performed during cleanup
+  reference/              original figures and source result notes
+  populations/            five retained captures and original manifests
+REVISION_PLAN.md       reviewer work plan and acceptance criteria
+```
+
+Older notebooks, diagnostic sweeps, plotting trials and unrelated results were
+removed from the active tree. They remain recoverable from Git commit `6e97f94`.
+The old README's binary-DFA and five-area results are not the submitted paper's
+four-area experiments.
+
+## Scientific issues to resolve before revision
+
+1. **Figure 3 protocol:** published values match the prefix-gated table, although
+   the manuscript says plasticity was active throughout extension. The saved
+   unfrozen table differs. Both records are retained; neither is silently chosen
+   as the true manuscript protocol.
+2. **Evaluation mismatch:** population-corruption clean accuracy is 95.0%, while
+   lexical clean recognition is 99.3%. Original evaluation code is missing.
+3. **Figure 5 interpretation:** pre-extension suffix rows are displayed as zeros.
+   Actual retained recordings can evoke suffix populations before extension;
+   these zeros do not prove new State populations were created by learning.
+4. **State counts:** 52 states/51 transitions before extension, 64/63 afterwards,
+   counting the root. Exactly 12 states and transitions are added.
+
+The model learns prefix-history representations and does not explicitly merge
+functionally equivalent histories. Terminal labels do not feed back into the
+State–Transition circuit. Capacity, retention and readout are separate metrics.
+See [REVISION_PLAN.md](REVISION_PLAN.md) before starting new reviewer experiments.
+
+## Focused checks
+
+Install the development extra from the adjacent simulator, then run:
+
+```bash
+python -m pip install -e '../pyac[dev]'
+python -m pytest checks
+python -m ruff check model.py experiments.py plots.py checks
+```
+
+These checks protect frozen evaluation, output supervision boundaries, exact
+corruption counts, the recovered corpus and reference-artifact integrity. They
+do not assert a desired scientific accuracy.

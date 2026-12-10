@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-10",
+  "python": "3.14.8",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.0",
+    "ipykernel": "7.3.0",
+    "pyac": "0.1.0"
+  },
+  "pyac": {
+    "commit": "2ac1e3bdd7aa1d50c4fdb5ce127fb1ad8d8a4f51",
+    "tests_passed": 50,
+    "warnings_as_errors": true,
+    "ruff_check": "passed",
+    "ruff_format_check": "passed",
+    "mypy": "passed",
+    "sdist_and_wheel_build": "passed",
+    "isolated_wheel_import": "passed",
+    "examples_run": [
+      "projection.py",
+      "coin_flip.py --trials 20"
+    ],
+    "ci_note": "CI configured for Python 3.11 and 3.14, not run remotely; local verification uses Python 3.14."
+  },
+  "experiment_repo": {
+    "tests_passed": 7,
+    "ruff_check": "passed",
+    "ruff_format_check": "passed",
+    "default_notebook": "All 10 code cells executed; no errors; Figures 1-5 PNG/PDF outputs visually inspected",
+    "fresh_notebook": "All cells executed with RUN_FRESH=True, N=240, k=3 and two lexical epochs; both gating modes and learned/frozen controls exercised",
+    "full_size_checks": "N=2000, k=30: one full 25-epoch capacity run; both gating modes at three ratios; learned/frozen lexical runs with 25 base/20 extension epochs, 3 corruption levels and 1 trial",
+    "campus_membership_matches_retained_seed_41100_out_of_30": {
+      "pre": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "post": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ]
+    },
+    "full_size_smoke_artifact": "artifacts/reconstruction_smoke.json",
+    "limitation": "No full 120-run original capacity reproduction or five-seed original raw-run reproduction was completed. Sources and exact seed/graph/evaluation definitions are missing."
+  },
+  "code_sha256": {
+    "model.py": "9309cc59a2ecc928ecb7bdc6ed249d483d0edaa5ad17bbd8771c61b671126975",
+    "experiments.py": "f6f87f655d7c056441274a96324fb1b2967ccb9bea3cc1d08022604dffb28dd2",
+    "plots.py": "9a3882a5b825d8654935d118452714c5d4ce355cd50b4e7e0b0e0ec0ca0a2f1d"
+  }
+}

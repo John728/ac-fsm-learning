@@ -1,0 +1,58 @@
+{
+  "cleanup_date": "2026-12-10",
+  "previous_experiment_commit": "6e97f94",
+  "pyac_commit": "2ac1e3bdd7aa1d50c4fdb5ce127fb1ad8d8a4f51",
+  "pyac_version": "0.1.0",
+  "reproduction_status": "Published aggregate redraws verified; exact simulation reproduction unavailable because original ignored code/caches are missing.",
+  "recovered_sources": [
+    "Tracked notebooks and figure assets at 6e97f94",
+    "Tracked diagnostic manifests with exact 36-word lexicon",
+    "Tracked five-seed population captures",
+    "Source result notes in Notes/University/Elec/Paper/Results"
+  ],
+  "not_recovered": [
+    "scripts/run_context_readout_ablation.py",
+    "Original clean prefix-tree generator and exact topology/network seed list",
+    "Original raw caches for Figures 2\u20135",
+    "Original full CMUdict snapshot (lexicon subset recovered from manifests)"
+  ],
+  "searches": [
+    "Current local filesystem filename search",
+    "Git tree/history and unreachable-object check",
+    "Local .local/share/Trash files and metadata"
+  ],
+  "summary_source_notes": "See original text and SHA-256 in artifacts/reference. Some historical interpretations are inconsistent; they are retained as provenance, not endorsed.",
+  "artifact_sha256": {
+    "artifacts/lexicon.json": "06588052dce05b7cee3fbca8c438d84b5d4bb35cc3b559ba3fb08e71f003af2c",
+    "artifacts/populations/manifest_41100.json": "c624f7db92e64a64a9b93ceea3ee5e79f0ccded044a38ac7afcf9114d3bcb0c4",
+    "artifacts/populations/manifest_41200.json": "5a03e5698571aea48c3e9cb6a0d3c210cff4f04ac222c77bdd08a4b735b437cf",
+    "artifacts/populations/manifest_41300.json": "e698ea9c1ff88ca52508a0a98bed13428121344704ad5b50214853e942176654",
+    "artifacts/populations/manifest_41400.json": "40d31b3c75431f71910629a79680f8d17814ee239b88d125bda7011df9edc85c",
+    "artifacts/populations/manifest_41500.json": "bc8920bc6d382e998138e934c73531b0b647708ff251f4209d84410c3b455a8e",
+    "artifacts/populations/populations_41100.npz": "71b4105ad280bd12ad70f4b12d58a92f1debfe13a027303e971e5ac8f643c16a",
+    "artifacts/populations/populations_41200.npz": "76ad8be8794a8e0eafc56dbb418e0a6fdee1a2f142d8e77152df82dec94d7a1a",
+    "artifacts/populations/populations_41300.npz": "7796e1cef80c5fe1e78dbb70a8396654a73c5c64c0159c6e0d0c5c344b642faf",
+    "artifacts/populations/populations_41400.npz": "d26b78a695f57d5d8a7873946fa9312634ee8ef12b31359bf3e4317c984c399f",
+    "artifacts/populations/populations_41500.npz": "d52f50ab5e6484578e83393be15497c4a83d2c943e9622281e2f643d0c647fb6",
+    "artifacts/published_summary.json": "99dd916686b2a6eb31b25ed7cbee0f8b3b6cc0c52dc8de1cbacec77a38cf3b83",
+    "artifacts/reconstruction_smoke.json": "74e8ab3608d2f21d33231ee418f4db736c3620b6df021c0d10ea10a309a61b07",
+    "artifacts/reference/2026-09-21-four-area-results.md": "cbb524b79469afaee30ac01e09461edbb4b77f64c8db21f5eda6c6f4fff90088",
+    "artifacts/reference/2026-09-22-continual-extension-acquisition.md": "2cb30efe375ac144403f5afd925116de2094f9b052b6b2965f744ff5eb0679cb",
+    "artifacts/reference/2026-09-22-prefix-state-emergence.md": "6cfc0fed23323dac146f2328a0e0074d57c4f8e8aededb719a969ab9de35bb66",
+    "artifacts/reference/2026-09-23-continual-extension-unfrozen.md": "75fb63ad12d2b07680f51367f8fd39e9dc816b67382bedd58cea151d88cf5a6c",
+    "artifacts/reference/clean_prefix_fsm_scaling.pdf": "67c2a4d0f07acdfbf7e1c8f0abbd0db0a41b3d3e78518ecfd424b12b8388504f",
+    "artifacts/reference/clean_prefix_fsm_scaling.png": "340d1ab281038ee514f975ac243ed23fbd8083250b413e005d8b3b09860fb16e",
+    "artifacts/reference/controlled_reuse_and_extension.pdf": "7bd3033dd3752cd85872c0e2841fa46abf2cf31fecce1eb6de55b1b97682f925",
+    "artifacts/reference/controlled_reuse_and_extension.png": "df455c61eb27c7b5f6f95571704e8e97db1183c8bb9e296221293f67523bc1aa",
+    "artifacts/reference/four_area_campus_trajectory.pdf": "7fee6b75064f7c3f33794ed641217c5ea529d66aa24f8029e4594fc5b3e8bce9",
+    "artifacts/reference/four_area_campus_trajectory.png": "73e82057f64685f5f1f2b059d3322577ee507b3db88cacae9039fc7592223477",
+    "artifacts/reference/noise_robustness_and_ablation.pdf": "799184572d0bb1e16809d347d2d50fb7b56657119abb1537a3d37da63355d35e",
+    "artifacts/reference/noise_robustness_and_ablation.png": "be81704e222fe72c98f721656c8e654070345ae5cb30bf434cf8abfd9745f987",
+    "artifacts/validation.json": "e86ac092255b3824b77e75fd404b4ef8d439d48a536854630878646f54e01758"
+  },
+  "supplied_documents_sha256": {
+    "First Submission - Continual Finite-State Model Learning through Interpretable Neuronal Assemblies.pdf": "00693bcfb45e7e04e697f39e23a256b6b4c8a376eb2a807345cdf003152f1047",
+    "Reviewer Comments and Responses.pdf": "1399b2f8230c1e10596f52be70837d1342e45de0023caafd29218f9b0c3eec2b",
+    "Consolidated Reviewer Feedback.md": "3156c6119875f6e14e7cc2884a8fcdbf657e11740a1c40938c1aef9f775bcfbb"
+  }
+}

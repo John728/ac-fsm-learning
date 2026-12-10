@@ -1,0 +1,241 @@
+{
+  "base_words": [
+    "back",
+    "bad",
+    "bag",
+    "band",
+    "bank",
+    "bat",
+    "cab",
+    "camp",
+    "can",
+    "cap",
+    "cat",
+    "dock",
+    "doll",
+    "dot",
+    "do",
+    "done",
+    "door",
+    "dorm",
+    "firm",
+    "first",
+    "hear",
+    "learn",
+    "new",
+    "phone",
+    "word",
+    "work",
+    "world",
+    "worm"
+  ],
+  "extension_words": [
+    "cats",
+    "candy",
+    "campus",
+    "dollar",
+    "learner",
+    "learning",
+    "news",
+    "phoneme"
+  ],
+  "pronunciations": {
+    "back": [
+      "B",
+      "AE",
+      "K"
+    ],
+    "bad": [
+      "B",
+      "AE",
+      "D"
+    ],
+    "bag": [
+      "B",
+      "AE",
+      "G"
+    ],
+    "band": [
+      "B",
+      "AE",
+      "N",
+      "D"
+    ],
+    "bank": [
+      "B",
+      "AE",
+      "NG",
+      "K"
+    ],
+    "bat": [
+      "B",
+      "AE",
+      "T"
+    ],
+    "cab": [
+      "K",
+      "AE",
+      "B"
+    ],
+    "camp": [
+      "K",
+      "AE",
+      "M",
+      "P"
+    ],
+    "can": [
+      "K",
+      "AE",
+      "N"
+    ],
+    "cap": [
+      "K",
+      "AE",
+      "P"
+    ],
+    "cat": [
+      "K",
+      "AE",
+      "T"
+    ],
+    "dock": [
+      "D",
+      "AA",
+      "K"
+    ],
+    "doll": [
+      "D",
+      "AA",
+      "L"
+    ],
+    "dot": [
+      "D",
+      "AA",
+      "T"
+    ],
+    "do": [
+      "D",
+      "UW"
+    ],
+    "done": [
+      "D",
+      "AH",
+      "N"
+    ],
+    "door": [
+      "D",
+      "AO",
+      "R"
+    ],
+    "dorm": [
+      "D",
+      "AO",
+      "R",
+      "M"
+    ],
+    "firm": [
+      "F",
+      "ER",
+      "M"
+    ],
+    "first": [
+      "F",
+      "ER",
+      "S",
+      "T"
+    ],
+    "hear": [
+      "HH",
+      "IY",
+      "R"
+    ],
+    "learn": [
+      "L",
+      "ER",
+      "N"
+    ],
+    "new": [
+      "N",
+      "UW"
+    ],
+    "phone": [
+      "F",
+      "OW",
+      "N"
+    ],
+    "word": [
+      "W",
+      "ER",
+      "D"
+    ],
+    "work": [
+      "W",
+      "ER",
+      "K"
+    ],
+    "world": [
+      "W",
+      "ER",
+      "L",
+      "D"
+    ],
+    "worm": [
+      "W",
+      "ER",
+      "M"
+    ],
+    "cats": [
+      "K",
+      "AE",
+      "T",
+      "S"
+    ],
+    "candy": [
+      "K",
+      "AE",
+      "N",
+      "D",
+      "IY"
+    ],
+    "campus": [
+      "K",
+      "AE",
+      "M",
+      "P",
+      "AH",
+      "S"
+    ],
+    "dollar": [
+      "D",
+      "AA",
+      "L",
+      "ER"
+    ],
+    "learner": [
+      "L",
+      "ER",
+      "N",
+      "ER"
+    ],
+    "learning": [
+      "L",
+      "ER",
+      "N",
+      "IH",
+      "NG"
+    ],
+    "news": [
+      "N",
+      "UW",
+      "Z"
+    ],
+    "phoneme": [
+      "F",
+      "OW",
+      "N",
+      "IY",
+      "M"
+    ]
+  },
+  "source": "Recovered from tracked diagnostics/context/manifest_41400.json at 6e97f94; stress digits already removed."
+}
