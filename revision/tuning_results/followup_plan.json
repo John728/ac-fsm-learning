@@ -1,0 +1,968 @@
+[
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "extension_inverse_small",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.1,
+      "schedule": "inverse",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "extension_inverse_small",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.1,
+      "schedule": "inverse",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_inverse",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_inverse",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_inverse",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_inverse",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "extension_inverse_small",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.1,
+      "schedule": "inverse",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "extension_inverse_small",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.1,
+      "schedule": "inverse",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "extension_inverse_small",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.1,
+      "schedule": "inverse",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "extension_inverse_small",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.1,
+      "schedule": "inverse",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_3e-5",
+      "base_core": 3e-05,
+      "core": 3e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_3e-5",
+      "base_core": 3e-05,
+      "core": 3e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_3e-5",
+      "base_core": 3e-05,
+      "core": 3e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_3e-5",
+      "base_core": 3e-05,
+      "core": 3e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-5",
+      "base_core": 1e-05,
+      "core": 1e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-5",
+      "base_core": 1e-05,
+      "core": 1e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-5",
+      "base_core": 1e-05,
+      "core": 1e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-5",
+      "base_core": 1e-05,
+      "core": 1e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "proportional_4000",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 4000,
+      "ns": 4000,
+      "no": 4000,
+      "ni": 4000,
+      "k": 60
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "proportional_4000",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 4000,
+      "ns": 4000,
+      "no": 4000,
+      "ni": 4000,
+      "k": 60
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "proportional_4000",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 4000,
+      "ns": 4000,
+      "no": 4000,
+      "ni": 4000,
+      "k": 60
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "proportional_4000",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 4000,
+      "ns": 4000,
+      "no": 4000,
+      "ni": 4000,
+      "k": 60
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "proportional_4000_low",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 4000,
+      "ns": 4000,
+      "no": 4000,
+      "ni": 4000,
+      "k": 60
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "proportional_4000_low",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 4000,
+      "ns": 4000,
+      "no": 4000,
+      "ni": 4000,
+      "k": 60
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "proportional_4000_low",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 4000,
+      "ns": 4000,
+      "no": 4000,
+      "ni": 4000,
+      "k": 60
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "proportional_4000_low",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 4000,
+      "ns": 4000,
+      "no": 4000,
+      "ni": 4000,
+      "k": 60
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "core_stopped",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "core_stopped",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "core_stopped",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "core_stopped",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-5",
+      "base_core": 1e-05,
+      "core": 1e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "core_stopped",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-5",
+      "base_core": 1e-05,
+      "core": 1e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "core_stopped",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-5",
+      "base_core": 1e-05,
+      "core": 1e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "core_stopped",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-5",
+      "base_core": 1e-05,
+      "core": 1e-05,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "core_stopped",
+    "maximum_epochs": 12,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 6,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51001,
+    "stream_seed": 61001,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "followup",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 51002,
+    "stream_seed": 61002,
+    "length": 20,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  }
+]

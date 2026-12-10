@@ -12,3 +12,5 @@ revision/results/lexical_*.json
 revision/results/reuse_*.json
 revision/results/*.tmp
 revision/results/*.lock
+revision/tuning_results/checkpoints/
+revision/tuning_results/lexical_checkpoints/

@@ -1,5 +1,11 @@
 # Synthesis for the rewritten paper
 
+The later [learning-rate and size follow-up](TUNING_SYNTHESIS.md), presented in
+[continual_tuning.ipynb](../continual_tuning.ipynb), establishes stronger clean
+retention under reduced and decreasing core plasticity, with an explicit
+retention–robustness trade-off. The results below describe the original reviewer
+campaign at its declared settings.
+
 Completed **175 simulations**: 120 capacity runs, 30 fixed-budget successive-learning runs, 10 exposure follow-ups, 10 lexical runs and five paired transfer studies. Every main condition uses five paired graph/network instances. Reported ± values are sample SD across instances; noise draws are averaged within instance.
 
 ## What the results establish

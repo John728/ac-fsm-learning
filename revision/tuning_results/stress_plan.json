@@ -1,0 +1,212 @@
+[
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54001,
+    "stream_seed": 64001,
+    "length": 6,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54002,
+    "stream_seed": 64002,
+    "length": 6,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54003,
+    "stream_seed": 64003,
+    "length": 6,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54004,
+    "stream_seed": 64004,
+    "length": 6,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54005,
+    "stream_seed": 64005,
+    "length": 6,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54001,
+    "stream_seed": 64001,
+    "length": 20,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54002,
+    "stream_seed": 64002,
+    "length": 20,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54003,
+    "stream_seed": 64003,
+    "length": 20,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54004,
+    "stream_seed": 64004,
+    "length": 20,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  },
+  {
+    "stage": "stress",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 54005,
+    "stream_seed": 64005,
+    "length": 20,
+    "sessions": 20,
+    "extended_roots": true,
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "noise_trials": 3
+  }
+]

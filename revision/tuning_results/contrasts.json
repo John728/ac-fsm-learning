@@ -1,0 +1,412 @@
+[
+  {
+    "length": 6,
+    "condition": [
+      "baseline",
+      "stopped"
+    ],
+    "reference": [
+      "baseline",
+      "fixed"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.13571428571428573,
+      "sd": 0.09910312089651145,
+      "ci95_halfwidth": 0.12305277732683341
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.825,
+      "sd": 0.11180339887498948,
+      "ci95_halfwidth": 0.13882225525988964
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": -0.1285714285714286,
+      "sd": 0.038713363194069275,
+      "ci95_halfwidth": 0.048068989327462494
+    },
+    "epochs": {
+      "n": 5,
+      "mean": -10.3,
+      "sd": 0.41231056256176596,
+      "ci95_halfwidth": 0.5119511816120855
+    }
+  },
+  {
+    "length": 6,
+    "condition": [
+      "core_1e-4",
+      "stopped"
+    ],
+    "reference": [
+      "baseline",
+      "stopped"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.42142857142857154,
+      "sd": 0.06388765649999402,
+      "ci95_halfwidth": 0.07932700300565126
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.175,
+      "sd": 0.11180339887498948,
+      "ci95_halfwidth": 0.13882225525988964
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": -0.04642857142857142,
+      "sd": 0.019066211164341623,
+      "ci95_halfwidth": 0.023673827984913662
+    },
+    "epochs": {
+      "n": 5,
+      "mean": -0.11999999999999997,
+      "sd": 0.24899799195977476,
+      "ci95_halfwidth": 0.30917184224148264
+    }
+  },
+  {
+    "length": 6,
+    "condition": [
+      "core_1e-4_inverse",
+      "stopped"
+    ],
+    "reference": [
+      "baseline",
+      "stopped"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.5,
+      "sd": 0.05646924393157817,
+      "ci95_halfwidth": 0.07011582719562699
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.175,
+      "sd": 0.11180339887498948,
+      "ci95_halfwidth": 0.13882225525988964
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": -0.04642857142857142,
+      "sd": 0.018385053823191062,
+      "ci95_halfwidth": 0.022828059437294813
+    },
+    "epochs": {
+      "n": 5,
+      "mean": -0.1,
+      "sd": 0.25495097567963937,
+      "ci95_halfwidth": 0.3165634478083317
+    }
+  },
+  {
+    "length": 6,
+    "condition": [
+      "core_1e-4_inverse",
+      "stopped"
+    ],
+    "reference": [
+      "core_1e-4",
+      "stopped"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.07857142857142856,
+      "sd": 0.0686978002202548,
+      "ci95_halfwidth": 0.085299585289285
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.006681531047810615,
+      "ci95_halfwidth": 0.008296216554947113
+    },
+    "epochs": {
+      "n": 5,
+      "mean": 0.019999999999999973,
+      "sd": 0.04472135954999573,
+      "ci95_halfwidth": 0.055528902103955786
+    }
+  },
+  {
+    "length": 6,
+    "condition": [
+      "frozen_random",
+      "stopped"
+    ],
+    "reference": [
+      "baseline",
+      "stopped"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.5,
+      "sd": 0.05646924393157817,
+      "ci95_halfwidth": 0.07011582719562699
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.175,
+      "sd": 0.11180339887498948,
+      "ci95_halfwidth": 0.13882225525988964
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": -0.054285714285714284,
+      "sd": 0.01828069127438531,
+      "ci95_halfwidth": 0.02269847621768193
+    },
+    "epochs": {
+      "n": 5,
+      "mean": -0.040000000000000036,
+      "sd": 0.20736441353327728,
+      "ci95_halfwidth": 0.2574769267929078
+    }
+  },
+  {
+    "length": 20,
+    "condition": [
+      "baseline",
+      "stopped"
+    ],
+    "reference": [
+      "baseline",
+      "fixed"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.02857142857142857,
+      "sd": 0.05297284633639759,
+      "ci95_halfwidth": 0.06577447617828504
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.45,
+      "sd": 0.18957188610128875,
+      "ci95_halfwidth": 0.23538458604355478
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.020000000000000018,
+      "sd": 0.02738612787525833,
+      "ci95_halfwidth": 0.03400436903291282
+    },
+    "noisy": {
+      "n": 5,
+      "mean": -0.0314285714285714,
+      "sd": 0.08350577396632095,
+      "ci95_halfwidth": 0.10368611317612186
+    },
+    "epochs": {
+      "n": 5,
+      "mean": -8.34,
+      "sd": 0.7197221686178632,
+      "ci95_halfwidth": 0.8936531054819397
+    }
+  },
+  {
+    "length": 20,
+    "condition": [
+      "core_1e-4",
+      "stopped"
+    ],
+    "reference": [
+      "baseline",
+      "stopped"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.2357142857142857,
+      "sd": 0.06961995960577833,
+      "ci95_halfwidth": 0.08644459739889526
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.25,
+      "sd": 0.25,
+      "ci95_halfwidth": 0.310415999550941
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": -0.18285714285714288,
+      "sd": 0.06611485059642619,
+      "ci95_halfwidth": 0.08209242973220306
+    },
+    "epochs": {
+      "n": 5,
+      "mean": -2.2199999999999998,
+      "sd": 0.7429670248402681,
+      "ci95_halfwidth": 0.9225154065967227
+    }
+  },
+  {
+    "length": 20,
+    "condition": [
+      "core_1e-4_inverse",
+      "stopped"
+    ],
+    "reference": [
+      "baseline",
+      "stopped"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.5142857142857142,
+      "sd": 0.054163396028939666,
+      "ci95_halfwidth": 0.0672527388695871
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.425,
+      "sd": 0.2436698586202241,
+      "ci95_halfwidth": 0.3025560908961334
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": -0.1685714285714286,
+      "sd": 0.059193129082793436,
+      "ci95_halfwidth": 0.0734979773231328
+    },
+    "epochs": {
+      "n": 5,
+      "mean": -2.2,
+      "sd": 0.7314369419163896,
+      "ci95_halfwidth": 0.9081989177338388
+    }
+  },
+  {
+    "length": 20,
+    "condition": [
+      "core_1e-4_inverse",
+      "stopped"
+    ],
+    "reference": [
+      "core_1e-4",
+      "stopped"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.2785714285714286,
+      "sd": 0.06388765649999405,
+      "ci95_halfwidth": 0.0793270030056513
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.175,
+      "sd": 0.18957188610128875,
+      "ci95_halfwidth": 0.23538458604355478
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": 0.014285714285714273,
+      "sd": 0.017496355305594128,
+      "ci95_halfwidth": 0.021724594482737645
+    },
+    "epochs": {
+      "n": 5,
+      "mean": 0.020000000000000063,
+      "sd": 0.08366600265340754,
+      "ci95_halfwidth": 0.10388506336835673
+    }
+  },
+  {
+    "length": 20,
+    "condition": [
+      "frozen_random",
+      "stopped"
+    ],
+    "reference": [
+      "baseline",
+      "stopped"
+    ],
+    "final_all": {
+      "n": 5,
+      "mean": 0.6071428571428572,
+      "sd": 0.025253813613805257,
+      "ci95_halfwidth": 0.03135675118161008
+    },
+    "final_base": {
+      "n": 5,
+      "mean": 0.55,
+      "sd": 0.18957188610128875,
+      "ci95_halfwidth": 0.23538458604355478
+    },
+    "acquisition": {
+      "n": 5,
+      "mean": 0.0,
+      "sd": 0.0,
+      "ci95_halfwidth": 0.0
+    },
+    "noisy": {
+      "n": 5,
+      "mean": -0.16857142857142857,
+      "sd": 0.07531396867481503,
+      "ci95_halfwidth": 0.09351464346536387
+    },
+    "epochs": {
+      "n": 5,
+      "mean": -1.9799999999999998,
+      "sd": 0.8136338242723197,
+      "ci95_halfwidth": 1.0102598273197871
+    }
+  }
+]

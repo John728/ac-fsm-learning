@@ -1,0 +1,152 @@
+[
+  {
+    "profile": {
+      "name": "lexical_moderate_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56001,
+    "stream_seed": 66001,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56002,
+    "stream_seed": 66002,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56003,
+    "stream_seed": 66003,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56004,
+    "stream_seed": 66004,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56005,
+    "stream_seed": 66005,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_core_1e-3",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56001,
+    "stream_seed": 66001,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_core_1e-3",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56002,
+    "stream_seed": 66002,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_core_1e-3",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56003,
+    "stream_seed": 66003,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_core_1e-3",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56004,
+    "stream_seed": 66004,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_moderate_core_1e-3",
+      "base_core": 0.003,
+      "core": 0.001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 56005,
+    "stream_seed": 66005,
+    "noise_trials": 10
+  }
+]

@@ -1,5 +1,11 @@
 # Notes for rewriting this paper
 
+The later [learning-rate and size follow-up](TUNING_SYNTHESIS.md), presented in
+[continual_tuning.ipynb](../continual_tuning.ipynb), establishes stronger clean
+retention under reduced and decreasing core plasticity, with an explicit
+retention–robustness trade-off. The results below describe the original reviewer
+campaign at its declared settings.
+
 Keep the accepted paper's four-area model and research question. Use the new
 experiments to qualify its claims and answer the reviewers. The executed notebook
 and measured synthesis are the numerical authorities; this document supplies

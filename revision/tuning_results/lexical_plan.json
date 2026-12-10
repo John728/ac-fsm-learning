@@ -1,0 +1,227 @@
+[
+  {
+    "profile": {
+      "name": "lexical_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55001,
+    "stream_seed": 65001,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55002,
+    "stream_seed": 65002,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55003,
+    "stream_seed": 65003,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55004,
+    "stream_seed": 65004,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_original",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55005,
+    "stream_seed": 65005,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_post_base_inverse",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55001,
+    "stream_seed": 65001,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_post_base_inverse",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55002,
+    "stream_seed": 65002,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_post_base_inverse",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55003,
+    "stream_seed": 65003,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_post_base_inverse",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55004,
+    "stream_seed": 65004,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_post_base_inverse",
+      "base_core": 0.003,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55005,
+    "stream_seed": 65005,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55001,
+    "stream_seed": 65001,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55002,
+    "stream_seed": 65002,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55003,
+    "stream_seed": 65003,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55004,
+    "stream_seed": 65004,
+    "noise_trials": 10
+  },
+  {
+    "profile": {
+      "name": "lexical_frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "seed": 55005,
+    "stream_seed": 65005,
+    "noise_trials": 10
+  }
+]

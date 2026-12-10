@@ -1,0 +1,13 @@
+{
+  "runs": 152,
+  "stages": {
+    "followup": 50,
+    "confirmation": 50,
+    "screen": 42,
+    "stress": 10
+  },
+  "configuration_coverage": "Exact equality with all declared plans",
+  "source_coverage": "All worker source fingerprints present in executed sources or current module",
+  "cohort_accounting": "All sessions satisfy weighted old/new/total identities",
+  "selection": "Locked discovery selection retained; confirmation never used to replace it"
+}

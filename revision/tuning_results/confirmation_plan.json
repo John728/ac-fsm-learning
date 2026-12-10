@@ -1,0 +1,952 @@
+[
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "fixed",
+    "maximum_epochs": 12,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "baseline",
+      "base_core": 0.003,
+      "core": 0.003,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "core_1e-4_inverse",
+      "base_core": 0.0001,
+      "core": 0.0001,
+      "output": 0.4,
+      "schedule": "inverse_core",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 6,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52001,
+    "stream_seed": 62001,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52002,
+    "stream_seed": 62002,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52003,
+    "stream_seed": 62003,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52004,
+    "stream_seed": 62004,
+    "length": 20,
+    "noise_trials": 10
+  },
+  {
+    "stage": "confirmation",
+    "profile": {
+      "name": "frozen_random",
+      "base_core": 0,
+      "core": 0,
+      "output": 0.4,
+      "schedule": "constant",
+      "na": 2000,
+      "ns": 2000,
+      "no": 2000
+    },
+    "exposure": "stopped",
+    "maximum_epochs": 48,
+    "seed": 52005,
+    "stream_seed": 62005,
+    "length": 20,
+    "noise_trials": 10
+  }
+]

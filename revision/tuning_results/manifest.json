@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "completed_utc": "2026-12-10T23:41:11.096376+00:00",
+  "python": "3.14.8",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.0",
+    "pyac": "0.1.0"
+  },
+  "pyac_commit": "2ac1e3bdd7aa1d50c4fdb5ce127fb1ad8d8a4f51",
+  "verification": {
+    "runs": 152,
+    "stages": {
+      "followup": 50,
+      "confirmation": 50,
+      "screen": 42,
+      "stress": 10
+    },
+    "configuration_coverage": "Exact equality with all declared plans",
+    "source_coverage": "All worker source fingerprints present in executed sources or current module",
+    "cohort_accounting": "All sessions satisfy weighted old/new/total identities",
+    "selection": "Locked discovery selection retained; confirmation never used to replace it"
+  },
+  "lexical_verification": {
+    "runs": 25,
+    "paired_instances_per_comparison": 5,
+    "base_weight_parity": "Original and reduced-rate conditions have bit-identical base weights",
+    "exposure": "25 base epochs and 20 presentations per added word in every condition",
+    "evaluation": "Frozen clean/noisy probes; ten paired noise draws per word; n is networks"
+  },
+  "artifacts": {
+    "continual_tuning.ipynb": {
+      "sha256": "f989ecf55b98b635b6385a7db36858b67f2db6080f4fc59f00b3042f92aed7f1",
+      "bytes": 2466656
+    },
+    "revision/TUNING_PROTOCOL.md": {
+      "sha256": "c502e3ff5687a5951ffd2ea6a25fe50f4cef6cb64d1ccfaaee6b2be05dd8ed90",
+      "bytes": 12737
+    },
+    "revision/TUNING_SYNTHESIS.md": {
+      "sha256": "a4b1bfa774151916581937fce616f5d9a329d559457530e52d52cefba810e0ce",
+      "bytes": 9716
+    },
+    "revision/tuning_results/additional_screen_plan.json": {
+      "sha256": "329ef2b1bc9744d8a0b35b761fc3a3f088377e3b8716c8fda66f5db62668c216",
+      "bytes": 3071
+    },
+    "revision/tuning_results/base_label_losses.json": {
+      "sha256": "b9cc912017027c440977d897977c38e2b8abbbe5db316fcbcb48129c38fc6b28",
+      "bytes": 351
+    },
+    "revision/tuning_results/checks.json": {
+      "sha256": "3102fba60decd91cd879ef8c14d690b2cc109d19a2def3c55b2fe2cbe7807cdd",
+      "bytes": 172
+    },
+    "revision/tuning_results/confirmation_plan.json": {
+      "sha256": "08011da3c315b19f77b1ae6f8cac7b1eb9f234d02fea8223e8d9e31b996408ec",
+      "bytes": 19008
+    },
+    "revision/tuning_results/contrasts.json": {
+      "sha256": "ab695cabb359a33c6f420dc1b404dd5b161c4ac656769fc43875523127eab7d2",
+      "bytes": 8336
+    },
+    "revision/tuning_results/followup_plan.json": {
+      "sha256": "a5a81d54943346d82c59422c45d73d08fd050ba10ac44413b0066c91b9381b71",
+      "bytes": 19229
+    },
+    "revision/tuning_results/lexical_contrasts.json": {
+      "sha256": "e220b787d356c0e43f216fff3db2a715643d49a3e3e313572b1ce0f1c704cbb3",
+      "bytes": 1695
+    },
+    "revision/tuning_results/lexical_moderate_plan.json": {
+      "sha256": "d44467a3e2c6f52c4fcff5ba41edbc81e4083ed76885a32ae0c147cc39c23d19",
+      "bytes": 2958
+    },
+    "revision/tuning_results/lexical_plan.json": {
+      "sha256": "5bdd2febbf4018e9ac565e713cd6d6fc2a8990a325b1ce93fd2224113459af87",
+      "bytes": 4348
+    },
+    "revision/tuning_results/lexical_summary.json": {
+      "sha256": "36729286d2709c0cf29e45eb55b805fbbe9aac65b325b9e0017ef9da8cfad4b2",
+      "bytes": 6494
+    },
+    "revision/tuning_results/notebook_execution.json": {
+      "sha256": "7ddbc7a5a99bfe1ab963620a8bce7234d7dbd56ed9e87bc1bb78f303d91dcad3",
+      "bytes": 127
+    },
+    "revision/tuning_results/portable_verification.json": {
+      "sha256": "71df4b364ad8ab1b46da348811a9e0dbef80f66d97ba0ae9081b78e900f10ffd",
+      "bytes": 1670
+    },
+    "revision/tuning_results/screen_plan.json": {
+      "sha256": "4ef0e2292e79e9c104f99b0614d034f7e9ddca197f7de43318c821299433b7b2",
+      "bytes": 12693
+    },
+    "revision/tuning_results/selection.json": {
+      "sha256": "47a4c953f861cd5ec727475eeaa6ae580248ce7a8eac42b04334d78daf35221e",
+      "bytes": 84032
+    },
+    "revision/tuning_results/stress_plan.json": {
+      "sha256": "6b8d1454b4fabf0faebf0d5e5f7d3e83dadaa9e10e9e6b383ba97d79ba5ee578",
+      "bytes": 4338
+    },
+    "revision/tuning_results/summary.json": {
+      "sha256": "8b3d1d3fdc3878a48958e288b4f5b4bc4b6e6fe91eb723b0155d8cf8493e8e02",
+      "bytes": 91271
+    },
+    "revision/tuning_results/verification.json": {
+      "sha256": "f1c70d7c9cee1badb5ba97af1d75fabc89c2bb075146d41d8a0f434cced6a93f",
+      "bytes": 461
+    },
+    "revision/tuning_results/lexical_runs.json.gz": {
+      "sha256": "81cd438ab2a2260c4b2c8e6111785dcbbfa4e99a4833f9d3743cd26cff5178d7",
+      "bytes": 45870
+    },
+    "revision/tuning_results/runs.json.gz": {
+      "sha256": "19f31642fdc8ccaa0f8a8c97463ea1e2eed9f1effa13aaa671dc8d69e72a8fb8",
+      "bytes": 334513
+    },
+    "revision/tuning_results/executed_sources.zip": {
+      "sha256": "a5fd1df44727dfb95387e4f0c6f032b7792576edd2cee1320c1a5d18ba24da6e",
+      "bytes": 29669
+    },
+    "revision/tuning_figures/01_discovery.pdf": {
+      "sha256": "b686e0e25ed7b9b920edda7f81c51391bbc6d4cbaa1db258c0777205376938d3",
+      "bytes": 21116
+    },
+    "revision/tuning_figures/01_discovery.png": {
+      "sha256": "9473cb1d6ea9bc17416d11741e3d0c8ba4138969b97d768f622c193a95a88e06",
+      "bytes": 370285
+    },
+    "revision/tuning_figures/02_confirmation.pdf": {
+      "sha256": "1bb3c0dfed9a3c8a3413c292e34b81fd2da3f398a5cf35eb7907366e8554ef5d",
+      "bytes": 18465
+    },
+    "revision/tuning_figures/02_confirmation.png": {
+      "sha256": "c7ff93010f18a5562b36ad274f5f5711eca4268da9e6cf0127230e2f93ebb116",
+      "bytes": 505563
+    },
+    "revision/tuning_figures/03_tradeoffs.pdf": {
+      "sha256": "ad876c66f2100197a220355fed1ea2a412df9b2cf495828f60e44f3c6fe51f32",
+      "bytes": 22272
+    },
+    "revision/tuning_figures/03_tradeoffs.png": {
+      "sha256": "a2485e5ede05b219b98af37cf9fa79ccaa81cacf61d3ba6b703f72f95ef0677f",
+      "bytes": 228443
+    },
+    "revision/tuning_figures/04_cohort_retention.pdf": {
+      "sha256": "f620b7679c30fd593e39232fc0a4a75362eecc10111a1725845c7388f08343fd",
+      "bytes": 22711
+    },
+    "revision/tuning_figures/04_cohort_retention.png": {
+      "sha256": "112f8e23094e37ab98daea245493539445a92971430ad0fde8f8f0402218ad27",
+      "bytes": 189301
+    },
+    "revision/tuning_figures/05_twenty_sessions.pdf": {
+      "sha256": "9443a2f3a836e084ad22ab93f8e1f8634ba9cdf950f6973d0a0f88cd50875c95",
+      "bytes": 15402
+    },
+    "revision/tuning_figures/05_twenty_sessions.png": {
+      "sha256": "09f2147ce06b37a5712e48f4e933b25c58b6777d17f0c34f6c9dc3372e6dc0f4",
+      "bytes": 160570
+    },
+    "revision/tuning_figures/06_phoneme_rate_schedule.pdf": {
+      "sha256": "2ea36f0a2fe06588549ae2ad6ffc81da4e3b6470e6aca655a0289f235e917974",
+      "bytes": 15981
+    },
+    "revision/tuning_figures/06_phoneme_rate_schedule.png": {
+      "sha256": "f0d4538cbe80e0d069dbd401b493b33ac50646606b4a180edf1dc89d2dc6d84e",
+      "bytes": 183590
+    },
+    "revision/tuning_figures/07_phoneme_moderate_rate.pdf": {
+      "sha256": "6b0928240110c091104ad4494bfa810368af73c5aada8e53fc68136e2d1bfcbf",
+      "bytes": 15677
+    },
+    "revision/tuning_figures/07_phoneme_moderate_rate.png": {
+      "sha256": "371ca0f95184d9ded0094dc51b1eaeb8ca6e54c25029154e42fac6282e3a7920",
+      "bytes": 175733
+    },
+    "revision/tuning_figures/continual_tuning_figures.pdf": {
+      "sha256": "3909dbfddf850915dcc36c83221e206b34b95f2c3eef1340b6d9acff6e5d1906",
+      "bytes": 60822
+    }
+  },
+  "current_source_sha256": {
+    "revision/tuning.py": "261c61b1e504eda22a63b8f219dc66651618351f22b8d109185eaeb869b71b0e",
+    "revision/tuning_report.py": "4a44b7c7de2f42511dee1f0608da3ac331b40660f9a369aae7ff382f57e7ed4a",
+    "revision/tuning_artifacts.py": "39ca4ff266238ea101a11c68e509ae9729bab176912d82858ea7d3124f392c7a",
+    "revision/build_tuning_notebook.py": "077e2ab87cdf0079f3b224dddeaafe155a91b89fc2cd719ee350528eeef1b4c9",
+    "revision/tuning_stream.py": "013ff96555ca39da7bb1402ce463b4b64af44db6e7daeed64fa3a40a0cea749b",
+    "revision/lexical_tuning.py": "4cf8e18e6b676aef560d19ca62129dfd6b903aa7e09508c67459e3e9f163f81b",
+    "revision/core.py": "5f1f4c68ec06833e7e1bcf567cb46d2e1369bce1d7566cad0e3acae3718621b1",
+    "revision/studies.py": "7f16e5f2ba1a923648616be33020a0c9d81967a44db4e002bcc18af04683dc96",
+    "revision/positive_normalization.py": "41cca1ad8db7773d00f30350903f817e1d41fc3ed2d27e39272da07b98858387",
+    "revision/normalization_divide.py": "90805691fc23556d190021a4f796d10db4c1e9d40999978301a0b44e53774c4b",
+    "revision/normalize_positive.c": "407bf260213bdeba3350768011c6f509fb1d0979cef3436f9040ba7372f6d2f5"
+  }
+}

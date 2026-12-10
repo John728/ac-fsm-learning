@@ -1,5 +1,11 @@
 # Continual finite-state learning with interpretable neuronal assemblies
 
+Open **[continual_tuning.ipynb](continual_tuning.ipynb)** for the parameter-only
+follow-up: lower learning rates, session schedules, larger neuronal areas and
+training exposure. It includes the full discovery screen, locked selection,
+independent confirmation, publication figures and a cell for tuning parameters.
+The measured conclusions are in [TUNING_SYNTHESIS.md](revision/TUNING_SYNTHESIS.md).
+
 Open **[reviewer_studies.ipynb](reviewer_studies.ipynb)** for the new experiments,
 paper figures, numerical tables and interpretation for the manuscript rewrite.
 The four-area Assembly Calculus model is unchanged: the studies vary data,
@@ -24,6 +30,15 @@ python -m pip install -r requirements.txt
 jupyter lab reviewer_studies.ipynb
 ```
 
+Use `jupyter lab continual_tuning.ipynb` to open the parameter follow-up instead.
+Both notebooks normally read their portable saved results and regenerate figures.
+The follow-up plans and all measured runs live in `revision/tuning_results/`;
+its design is recorded in [TUNING_PROTOCOL.md](revision/TUNING_PROTOCOL.md).
+For a fresh recomputation, move both `runs.json.gz` and `lexical_runs.json.gz`
+out of `revision/tuning_results/` before enabling its experiment switch.
+The saved [manifest](revision/tuning_results/manifest.json) records the environment
+and artifact hashes. The prior reviewer-study archive is independent.
+
 Start Jupyter at the repository root. Default execution reads the saved results
 and regenerates the figures; it requires no model training, dictionary download
 or external service. Set `RUN_EXPERIMENTS = True` to execute the declared studies;
@@ -37,6 +52,8 @@ choices, including the separately declared exposure follow-up.
 
 ## Results and figures
 
+- [Parameter-study figure collection](revision/tuning_figures/continual_tuning_figures.pdf):
+  vector PDF plots, with individual PDFs and 350-dpi PNGs beside it.
 - [Methods and reviewer coverage](revision/MANUSCRIPT_NOTES.md): text to adapt for
   the manuscript and a comment-by-comment evidence map.
 - [Scientific synthesis](revision/SYNTHESIS.md): measured findings, consequences
