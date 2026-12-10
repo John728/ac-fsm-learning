@@ -1,0 +1,38 @@
+{
+  "seed": 41100,
+  "base_epochs": 25,
+  "campus_presentations": 20,
+  "plasticity": "active throughout",
+  "replay": false,
+  "old_before": {
+    "accuracy": 0.9642857142857143,
+    "strict": 0.9642857142857143,
+    "fractional": 0.9642857142857143,
+    "tie_rate": 0.0
+  },
+  "old_after": {
+    "accuracy": 0.9642857142857143,
+    "strict": 0.9642857142857143,
+    "fractional": 0.9642857142857143,
+    "tie_rate": 0.0
+  },
+  "campus": {
+    "accuracy": 1.0,
+    "strict": 1.0,
+    "fractional": 1.0,
+    "tie_rate": 0.0
+  },
+  "same_prefix_membership": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "suffix_prepost_membership": [
+    1.0,
+    1.0
+  ],
+  "reference": "post-acquisition State response to each campus prefix",
+  "seconds": 441.3789236545563,
+  "source_sha256": "d426e1b9670ceeba02268d609f2997a2e8db2b9062792690cf907573ab729a73"
+}

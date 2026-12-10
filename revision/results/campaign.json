@@ -1,0 +1,1365 @@
+{
+  "protocol": "fixed AC, five paired graph/network instances; no hyperparameter search",
+  "configurations": [
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 8,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 16,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 48,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 2,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 4,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 16,
+      "ns": 2000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 4000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 32,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 11,
+      "seed": 41101,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 22,
+      "seed": 41202,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 33,
+      "seed": 41303,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 44,
+      "seed": 41404,
+      "beta": 0.0
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.003
+    },
+    {
+      "study": "capacity",
+      "q": 64,
+      "alphabet": 8,
+      "ns": 8000,
+      "topology_seed": 55,
+      "seed": 41505,
+      "beta": 0.0
+    },
+    {
+      "study": "continual",
+      "seed": 41100,
+      "stream_seed": 101,
+      "length": 6,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41100,
+      "stream_seed": 101,
+      "length": 6,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41100,
+      "stream_seed": 101,
+      "length": 6,
+      "control": "consolidated"
+    },
+    {
+      "study": "continual",
+      "seed": 41100,
+      "stream_seed": 101,
+      "length": 20,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41100,
+      "stream_seed": 101,
+      "length": 20,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41100,
+      "stream_seed": 101,
+      "length": 20,
+      "control": "consolidated"
+    },
+    {
+      "study": "lexical",
+      "seed": 41100,
+      "beta": 0.003
+    },
+    {
+      "study": "lexical",
+      "seed": 41100,
+      "beta": 0.0
+    },
+    {
+      "study": "reuse",
+      "seed": 41100
+    },
+    {
+      "study": "continual",
+      "seed": 41200,
+      "stream_seed": 202,
+      "length": 6,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41200,
+      "stream_seed": 202,
+      "length": 6,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41200,
+      "stream_seed": 202,
+      "length": 6,
+      "control": "consolidated"
+    },
+    {
+      "study": "continual",
+      "seed": 41200,
+      "stream_seed": 202,
+      "length": 20,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41200,
+      "stream_seed": 202,
+      "length": 20,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41200,
+      "stream_seed": 202,
+      "length": 20,
+      "control": "consolidated"
+    },
+    {
+      "study": "lexical",
+      "seed": 41200,
+      "beta": 0.003
+    },
+    {
+      "study": "lexical",
+      "seed": 41200,
+      "beta": 0.0
+    },
+    {
+      "study": "reuse",
+      "seed": 41200
+    },
+    {
+      "study": "continual",
+      "seed": 41300,
+      "stream_seed": 303,
+      "length": 6,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41300,
+      "stream_seed": 303,
+      "length": 6,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41300,
+      "stream_seed": 303,
+      "length": 6,
+      "control": "consolidated"
+    },
+    {
+      "study": "continual",
+      "seed": 41300,
+      "stream_seed": 303,
+      "length": 20,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41300,
+      "stream_seed": 303,
+      "length": 20,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41300,
+      "stream_seed": 303,
+      "length": 20,
+      "control": "consolidated"
+    },
+    {
+      "study": "lexical",
+      "seed": 41300,
+      "beta": 0.003
+    },
+    {
+      "study": "lexical",
+      "seed": 41300,
+      "beta": 0.0
+    },
+    {
+      "study": "reuse",
+      "seed": 41300
+    },
+    {
+      "study": "continual",
+      "seed": 41400,
+      "stream_seed": 404,
+      "length": 6,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41400,
+      "stream_seed": 404,
+      "length": 6,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41400,
+      "stream_seed": 404,
+      "length": 6,
+      "control": "consolidated"
+    },
+    {
+      "study": "continual",
+      "seed": 41400,
+      "stream_seed": 404,
+      "length": 20,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41400,
+      "stream_seed": 404,
+      "length": 20,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41400,
+      "stream_seed": 404,
+      "length": 20,
+      "control": "consolidated"
+    },
+    {
+      "study": "lexical",
+      "seed": 41400,
+      "beta": 0.003
+    },
+    {
+      "study": "lexical",
+      "seed": 41400,
+      "beta": 0.0
+    },
+    {
+      "study": "reuse",
+      "seed": 41400
+    },
+    {
+      "study": "continual",
+      "seed": 41500,
+      "stream_seed": 505,
+      "length": 6,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41500,
+      "stream_seed": 505,
+      "length": 6,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41500,
+      "stream_seed": 505,
+      "length": 6,
+      "control": "consolidated"
+    },
+    {
+      "study": "continual",
+      "seed": 41500,
+      "stream_seed": 505,
+      "length": 20,
+      "control": "learned"
+    },
+    {
+      "study": "continual",
+      "seed": 41500,
+      "stream_seed": 505,
+      "length": 20,
+      "control": "random"
+    },
+    {
+      "study": "continual",
+      "seed": 41500,
+      "stream_seed": 505,
+      "length": 20,
+      "control": "consolidated"
+    },
+    {
+      "study": "lexical",
+      "seed": 41500,
+      "beta": 0.003
+    },
+    {
+      "study": "lexical",
+      "seed": 41500,
+      "beta": 0.0
+    },
+    {
+      "study": "reuse",
+      "seed": 41500
+    }
+  ]
+}

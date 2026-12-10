@@ -1,0 +1,38 @@
+[
+  {
+    "n": 120,
+    "state_neurons": 240,
+    "k": 6,
+    "identical_sequences": 60,
+    "max_weight_error": 0.0,
+    "compiled_loop_used": true,
+    "seconds": 0.8583886623382568
+  },
+  {
+    "n": 2000,
+    "state_neurons": 2000,
+    "k": 30,
+    "identical_sequences": 12,
+    "max_weight_error": 0.0,
+    "compiled_loop_used": true,
+    "seconds": 3.352766513824463
+  },
+  {
+    "n": 2000,
+    "state_neurons": 4000,
+    "k": 30,
+    "identical_sequences": 3,
+    "max_weight_error": 0.0,
+    "compiled_loop_used": true,
+    "seconds": 1.5742156505584717
+  },
+  {
+    "n": 2000,
+    "state_neurons": 8000,
+    "k": 30,
+    "identical_sequences": 3,
+    "max_weight_error": 0.0,
+    "compiled_loop_used": true,
+    "seconds": 4.130620241165161
+  }
+]

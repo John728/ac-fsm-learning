@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "completed_utc": "2026-12-10T12:16:35.333577+00:00",
+  "counts": {
+    "capacity": 120,
+    "continual": 40,
+    "lexical": 10,
+    "reuse": 5
+  },
+  "model": "Unchanged four-area pyac AC model; only data, training exposure, State size and declared controls vary",
+  "pyac_commit": "2ac1e3bdd7aa1d50c4fdb5ce127fb1ad8d8a4f51",
+  "python": "3.14.8",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.0",
+    "pyac": "0.1.0"
+  },
+  "statistics": "Mean and sample SD across five paired instances; noise draws averaged within network. Symbolic values deterministic on fixed corpus.",
+  "verification": {
+    "wrapper_vs_independent_native_network": "Every population and sparse weight equal, maximum error 0",
+    "allocation_free_vs_original_normalization": "Every population and sparse weight equal through State size 8000, maximum error 0",
+    "frozen_evaluation": "Weight fingerprints checked in experiment code",
+    "reported_source_hash_coverage": "Every per-run fingerprint found in current sources or executed_sources.zip",
+    "unit_and_artifact_checks": {
+      "checks": {
+        "passed": 17,
+        "failed": 0,
+        "skipped": 0
+      },
+      "notebook_execution": {
+        "code_cells": 12,
+        "executed_code_cells": 12,
+        "image_outputs": 8,
+        "error_outputs": 0,
+        "seconds": 18.44649887084961
+      },
+      "portable_archive_only_execution": {
+        "code_cells": 12,
+        "executed_code_cells": 12,
+        "image_outputs": 8,
+        "error_outputs": 0,
+        "seconds": 18.44733452796936
+      },
+      "identical_regenerated_pngs": 8,
+      "intermediate_checkpoints_safely_packed_and_removed": 175
+    }
+  },
+  "execution_note": "Native and validated bit-identical normalization execution variants were used. Raw run source hashes capture contents at completion; executed_sources.zip retains source variants before formatting.",
+  "artifacts": {
+    "reviewer_studies.ipynb": {
+      "sha256": "ffc0ef74852b263bc37b2a79200bd9743a8eaaadc1518c43dac6796e485e574c",
+      "bytes": 2843849
+    },
+    "revision/results/runs.json.gz": {
+      "sha256": "4a801bbfb6d3f6073f64ab743a5a39093edc2c1d819e363b6c75a915a5b597b7",
+      "bytes": 99611
+    },
+    "revision/results/summary.json": {
+      "sha256": "94e6240c104c162f1c4a284a4371b8817bfc0235dde06cc57ab3d1c5a793c8c4",
+      "bytes": 91415
+    },
+    "revision/results/campus_populations.npz": {
+      "sha256": "55c27d068fcc8447ba53ab3b2acfe6829267ba04f2cd7cd3421213867d5eeb47",
+      "bytes": 2855
+    },
+    "revision/results/campus_example.json": {
+      "sha256": "a9a833e4048768c984c777f655a7e8771402edf685ec2e2d7b2ec40f9de2d632",
+      "bytes": 846
+    },
+    "revision/results/executed_sources.zip": {
+      "sha256": "3ee7af7fe0cbe8267c81780d6a2932d1c5ce534f4c607ec990fc42cef0e35f97",
+      "bytes": 47785
+    },
+    "revision/figures/01_capacity.pdf": {
+      "sha256": "2720467b7a479b3500f2f2ab6a8b20212e5fd31612f119e973bf767064877619",
+      "bytes": 28971
+    },
+    "revision/figures/02_successive_learning.pdf": {
+      "sha256": "5c48493d98ad8835f6556dd36e24f371250c8ba58ad795936ebc42a0325660e7",
+      "bytes": 41601
+    },
+    "revision/figures/03_phoneme_extensions.pdf": {
+      "sha256": "bf4f459a2b747b983c133f74be0a26f54ff699f8c1950c89aa77b6f5bd46d323",
+      "bytes": 25664
+    },
+    "revision/figures/04_population_robustness.pdf": {
+      "sha256": "6af7981cd71801b6da2263f7ed595feb098c7c41df135565dbe5075d9e465266",
+      "bytes": 26648
+    },
+    "revision/figures/05_whole_phoneme_errors.pdf": {
+      "sha256": "b811762d6d7510d2309c754698c40092bda74a3577960217584e99ef1e4b0b64",
+      "bytes": 13505
+    },
+    "revision/figures/06_functional_reuse.pdf": {
+      "sha256": "c5dba21b59eea843cdd44382e63a660214f002864b7d78a64612a673b863d2f0",
+      "bytes": 24328
+    },
+    "revision/figures/07_exposure_followup.pdf": {
+      "sha256": "b5e5ff919dedcd89912f6205f89d89386fdee78b2101de4801eb048cf8780594",
+      "bytes": 27330
+    },
+    "revision/figures/08_recorded_populations.pdf": {
+      "sha256": "fd5168df6113259c1d99652b0fd4a06ca224c7f69df92a26dfb5b2ed3fb93d7b",
+      "bytes": 25267
+    },
+    "revision/figures/paper_figures.pdf": {
+      "sha256": "bb60632b76e53a604ac6f384999bad0a8c90405af0d5b53472226aaecf66e8f7",
+      "bytes": 92855
+    },
+    "revision/figures/01_capacity.png": {
+      "sha256": "7b59160e652b1701acfa473704eb53f50b16d82620f9d1ddbf94ac4425359874",
+      "bytes": 396282
+    },
+    "revision/figures/02_successive_learning.png": {
+      "sha256": "078ecfc3b78f712844cce2bd8fbc769a8b1c7bc5cdb7ab9f43fb9ed316487cd8",
+      "bytes": 354612
+    },
+    "revision/figures/03_phoneme_extensions.png": {
+      "sha256": "af6357071e5229712ce64c9d0ffd47a0199a02d003f4654b33754b7eb224ce38",
+      "bytes": 213942
+    },
+    "revision/figures/04_population_robustness.png": {
+      "sha256": "9ebc4e94945f7a127f8654ebb2a164495d7063b81b7fd01770e7c8db2e0147fc",
+      "bytes": 329043
+    },
+    "revision/figures/05_whole_phoneme_errors.png": {
+      "sha256": "497f4c52f78d1ddc0e133b9e978d9b0ae43fe6b196a98f77b5cf9296db8c785c",
+      "bytes": 64853
+    },
+    "revision/figures/06_functional_reuse.png": {
+      "sha256": "3bc73339f2e81fabece097f8d8b82014a2437f460a400f14725b97f3e7a2243e",
+      "bytes": 165253
+    },
+    "revision/figures/07_exposure_followup.png": {
+      "sha256": "bf8c1668b08a41f18e391f262cda563ef97b71fe2cbb6a00dca8cd92488905fa",
+      "bytes": 312940
+    },
+    "revision/figures/08_recorded_populations.png": {
+      "sha256": "5a9fa1add8eb7a91cafc141b3cbb1ec9e0b5066b33367d2e4037614166d8e9d8",
+      "bytes": 252163
+    }
+  },
+  "current_source_sha256": {
+    "revision/build_notebook.py": "7f4f261eb2f9ed1339a0eac3739f29fb7462daaa8c34512c3af2f72740cfcbbb",
+    "revision/capture_example.py": "1606866aca41d2579a8a862d44a13dacfd2a197debb75dcb80c9cc3202b312e4",
+    "revision/core.py": "5f1f4c68ec06833e7e1bcf567cb46d2e1369bce1d7566cad0e3acae3718621b1",
+    "revision/followup.py": "4afb6111df34add714a6f819cde1f6b92b793d86abdf31373de07d253ec14142",
+    "revision/normalization_divide.py": "90805691fc23556d190021a4f796d10db4c1e9d40999978301a0b44e53774c4b",
+    "revision/pack.py": "c0bd9f6ea81f65aa481b7e952277681433e8ca7dd0685dee3ca0ee2851acf944",
+    "revision/positive_normalization.py": "41cca1ad8db7773d00f30350903f817e1d41fc3ed2d27e39272da07b98858387",
+    "revision/provenance.py": "872655a33f704f7680d54362375b5e8c35afcd6a723866d90044339cca2029c7",
+    "revision/report.py": "ccc14024ed1dc247426097302ca501154ddd6e75ac08070f44eeeac9c403d4a2",
+    "revision/run.py": "26339b6e847669d1d11643417b40ad95bc2a7454dba9ee06473b0f1210cc47ca",
+    "revision/storage.py": "dcb35a19d8e8096727207ceed78c9127b2a15bf74833c5412899b8bf3c26901c",
+    "revision/studies.py": "7f16e5f2ba1a923648616be33020a0c9d81967a44db4e002bcc18af04683dc96",
+    "revision/synthesis.py": "fd59a4ece27a7629bb05230fa5807b43e2a680e1a5e76846895e4c85b7d654d7",
+    "revision/validate_core.py": "a67ccca3ba9b988e56a6325fa779538afecd6377ee0fd0e1fd762058e5943e91",
+    "revision/validate_normalization.py": "3b4671ff634bf74fde3b5d8d87f8a5dc7e6e215649830f1d1c31166916e383f3",
+    "revision/normalize_positive.c": "407bf260213bdeba3350768011c6f509fb1d0979cef3436f9040ba7372f6d2f5"
+  }
+}

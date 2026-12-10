@@ -1,0 +1,18 @@
+[
+  {
+    "n": 120,
+    "ns": 240,
+    "k": 6,
+    "sequences": 60,
+    "max_weight_error": 0.0,
+    "seconds": 1.3306427001953125
+  },
+  {
+    "n": 2000,
+    "ns": 2000,
+    "k": 30,
+    "sequences": 12,
+    "max_weight_error": 0.0,
+    "seconds": 6.2806854248046875
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0
+  },
+  "notebook_execution": {
+    "code_cells": 12,
+    "executed_code_cells": 12,
+    "image_outputs": 8,
+    "error_outputs": 0,
+    "seconds": 18.44649887084961
+  },
+  "portable_archive_only_execution": {
+    "code_cells": 12,
+    "executed_code_cells": 12,
+    "image_outputs": 8,
+    "error_outputs": 0,
+    "seconds": 18.44733452796936
+  },
+  "identical_regenerated_pngs": 8,
+  "intermediate_checkpoints_safely_packed_and_removed": 175
+}

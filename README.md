@@ -1,105 +1,83 @@
-# Continual finite-state model learning with neuronal assemblies
+# Continual finite-state learning with interpretable neuronal assemblies
 
-Start with **[paper.ipynb](paper.ipynb)**. It walks through the submitted paper's
-four-area model, parameters, lexicon and Figures 1–5, and writes PNG/PDF figures
-to `output/`. The notebook is committed with readable outputs.
+Open **[reviewer_studies.ipynb](reviewer_studies.ipynb)** for the new experiments,
+paper figures, numerical tables and interpretation for the manuscript rewrite.
+The four-area Assembly Calculus model is unchanged: the studies vary data,
+training exposure and State-area size, and add matched experimental controls.
 
-## What is reproducible
+The notebook covers state readability/capacity, ten successive learning sessions,
+eight successive phoneme extensions, paired neuron-code corruption, every
+single phoneme edit against an edit-distance decoder, and a paired prefix-transfer
+experiment. Acquisition, retention, state separation and population preservation
+are measured separately.
 
-The original simulation scripts and raw result caches were excluded by the old
-`.gitignore` (`scripts/*`, `scripts`, `data`). They were absent from the checkout,
-Git history/objects and the local recycling bin checked on 10 December 2026.
+## Install and open
 
-- **Default:** redraw the published figures from retained rounded aggregate
-  tables and displayed matrices. This reproduces the reported curves, not the
-  underlying simulations. Original figure assets remain alongside the summaries.
-- **Fresh simulations:** set `RUN_FRESH = True` in the notebook. The reconstructed
-  model executes capacity, independent extension, lexical extension and input
-  corruption experiments, including a frozen-core control. `PROFILE = "smoke"`
-  is a functional check; `"paper"` uses the submission's replication counts and
-  training budgets. These are new measurements; exact original graph generation,
-  seed schedules and some evaluation details are unavailable.
-- **Retained neuron IDs:** the notebook independently measures preservation in
-  five population recordings. These belong to a separate prefix-gated lexical
-  capture, not the missing raw data for every published figure.
-
-Do not describe the default run as a fresh empirical reproduction. Do not use
-fresh reconstructed measurements to silently replace submission results.
-
-## Install and run
-
-Python 3.11 or newer. Clone `pyac` alongside this repository and use commit
-`2ac1e3b` (recorded in `artifacts/provenance.json`). No public package release is
-assumed. From this directory:
+Python 3.11 or newer. Keep the `pyac` repository alongside this checkout, using
+commit `2ac1e3b` for the recorded experiments.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e ../pyac
 python -m pip install -r requirements.txt
-jupyter lab paper.ipynb
+jupyter lab reviewer_studies.ipynb
 ```
 
-Keep the notebook at the repository root. Run all cells in order. The default
-run requires no network or dictionary download and no model training. Fresh
-full runs are sequential and may take hours. Outputs stay in ignored `output/`;
-reference artifacts are never overwritten. The tested package versions
-for this cleanup are recorded in `artifacts/validation.json`; this is a tested
-configuration, not a cross-platform lockfile.
+Start Jupyter at the repository root. Default execution reads the saved results
+and regenerates the figures; it requires no model training, dictionary download
+or external service. Set `RUN_EXPERIMENTS = True` to execute the declared studies;
+completed configurations are reused. For a full fresh recomputation, temporarily
+move `revision/results/runs.json.gz` out of the results directory before enabling
+that switch; completed per-run checkpoints are normally packed and removed.
+The full grid is a substantial CPU job.
+An optional C compiler accelerates normalization; otherwise the same operations use
+NumPy/SciPy. `revision/PROTOCOL.md` records the data generation, budgets, controls and analysis
+choices, including the separately declared exposure follow-up.
 
-## Layout
+## Results and figures
 
-```text
-paper.ipynb            narrative, parameters, figures and experiment entry point
-model.py               four-area construction, training, decoding and metrics
-experiments.py         reconstructed experimental protocols
-plots.py               figure rendering from explicit data
-requirements.txt       notebook dependencies
-checks/                focused model/provenance checks
-artifacts/
-  published_summary.json  transcribed means, SDs and displayed matrices
-  lexicon.json            exact recovered 28+8 pronunciations
-  provenance.json         source hashes, pyac revision and known discrepancies
-  validation.json         checks actually performed during cleanup
-  reference/              original figures and source result notes
-  populations/            five retained captures and original manifests
-REVISION_PLAN.md       reviewer work plan and acceptance criteria
-```
+- [Methods and reviewer coverage](revision/MANUSCRIPT_NOTES.md): text to adapt for
+  the manuscript and a comment-by-comment evidence map.
+- [Scientific synthesis](revision/SYNTHESIS.md): measured findings, consequences
+  for the claims, reviewer coverage and manuscript-ready numerical paragraphs.
+- [Figure collection](revision/figures/paper_figures.pdf): all paper figures in
+  one PDF. Individual vector PDFs and 350-dpi PNGs are in `revision/figures/`.
+- `revision/results/runs.json.gz`: portable raw per-run results, including every
+  seed and the full successive-learning accuracy matrices.
+- `revision/results/summary.json`: descriptive means, sample SDs and paired
+  summaries. Repeated words/noise draws do not inflate the network sample size.
+- `revision/results/campus_populations.npz`: actual neuron IDs for the illustrative
+  population comparison, with its protocol in `campus_example.json`.
+- `revision/results/manifest.json`: artifact integrity and verification record.
 
-Older notebooks, diagnostic sweeps, plotting trials and unrelated results were
-removed from the active tree. They remain recoverable from Git commit `6e97f94`.
-The old README's binary-DFA and five-area results are not the submitted paper's
-four-area experiments.
+All results are conditional on the declared model, finite vocabularies and
+training budgets. The synthesis reports limitations and negative results as well
+as improvements. No new plasticity rule, inhibition mechanism, feedback path or
+acoustic speech-recognition pipeline is introduced.
 
-## Scientific issues to resolve before revision
+## Code
 
-1. **Figure 3 protocol:** published values match the prefix-gated table, although
-   the manuscript says plasticity was active throughout extension. The saved
-   unfrozen table differs. Both records are retained; neither is silently chosen
-   as the true manuscript protocol.
-2. **Evaluation mismatch:** population-corruption clean accuracy is 95.0%, while
-   lexical clean recognition is 99.3%. Original evaluation code is missing.
-3. **Figure 5 interpretation:** pre-extension suffix rows are displayed as zeros.
-   Actual retained recordings can evoke suffix populations before extension;
-   these zeros do not prove new State populations were created by learning.
-4. **State counts:** 52 states/51 transitions before extension, 64/63 afterwards,
-   counting the root. Exactly 12 states and transitions are added.
+`revision/core.py` calls the existing `pyac` simulator directly. `studies.py` runs
+the primary studies; `followup.py` contains the acquisition-based exposure
+comparison; `report.py` renders the figures and summaries. `run.py` is a bounded
+local process runner with configuration-keyed checkpoints. The notebook uses
+these functions rather than duplicating simulation code.
 
-The model learns prefix-history representations and does not explicitly merge
-functionally equivalent histories. Terminal labels do not feed back into the
-State–Transition circuit. Capacity, retention and readout are separate metrics.
-See [REVISION_PLAN.md](REVISION_PLAN.md) before starting new reviewer experiments.
+The earlier [paper.ipynb](paper.ipynb), its three helper modules and `artifacts/`
+preserve the first-submission figures, summaries and recordings as reference
+material. They are separate from the new reviewer-study measurements. Earlier
+prototypes and diagnostics remain recoverable from Git commit `6e97f94`.
 
-## Focused checks
-
-Install the development extra from the adjacent simulator, then run:
+## Checks
 
 ```bash
 python -m pip install -e '../pyac[dev]'
 python -m pytest checks
-python -m ruff check model.py experiments.py plots.py checks
 ```
 
-These checks protect frozen evaluation, output supervision boundaries, exact
-corruption counts, the recovered corpus and reference-artifact integrity. They
-do not assert a desired scientific accuracy.
+Checks protect frozen evaluation, literal frozen-core controls, supervision
+boundaries, corruption counts, graph/corpus construction and artifact integrity.
+The new measurement wrapper was also checked against direct simulator calls for
+identical neuronal populations and weights. See `revision/literature.md` for the
+primary literature used to guide the measurements and interpretation.
