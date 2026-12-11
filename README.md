@@ -1,5 +1,13 @@
 # Continual finite-state learning with interpretable neuronal assemblies
 
+Open **[continual_finetuning_and_r31.ipynb](continual_finetuning_and_r31.ipynb)** for
+the latest joint retention/noise tuning and the direct R3.1 test of converging
+histories and counting cycles. It includes all exploratory settings, frozen
+selection, fresh confirmation, actual State populations and publication figures.
+See [FOLLOWUP_SYNTHESIS.md](revision/FOLLOWUP_SYNTHESIS.md) for the conclusions and
+manuscript-ready wording, and [FOLLOWUP_PROTOCOL.md](revision/FOLLOWUP_PROTOCOL.md)
+for the declared plans and adaptive additions.
+
 Open **[continual_tuning.ipynb](continual_tuning.ipynb)** for the parameter-only
 follow-up: lower learning rates, session schedules, larger neuronal areas and
 training exposure. It includes the full discovery screen, locked selection,
@@ -27,11 +35,11 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e ../pyac
 python -m pip install -r requirements.txt
-jupyter lab reviewer_studies.ipynb
+jupyter lab continual_finetuning_and_r31.ipynb
 ```
 
 Use `jupyter lab continual_tuning.ipynb` to open the parameter follow-up instead.
-Both notebooks normally read their portable saved results and regenerate figures.
+All three revision notebooks normally read their portable saved results and regenerate figures.
 The follow-up plans and all measured runs live in `revision/tuning_results/`;
 its design is recorded in [TUNING_PROTOCOL.md](revision/TUNING_PROTOCOL.md).
 For a fresh recomputation, move both `runs.json.gz` and `lexical_runs.json.gz`
@@ -52,6 +60,12 @@ choices, including the separately declared exposure follow-up.
 
 ## Results and figures
 
+- [Latest follow-up figure collection](revision/followup_figures/followup_figures.pdf):
+  vector PDFs and 350-dpi PNGs; rates/exposure, proportional size, R3.1 behavior,
+  state decoding and recorded populations. Packed measurements and source
+  provenance are in `revision/followup_results/`. To recompute this notebook's
+  simulations, move its `runs.json.gz` out of that directory and enable
+  `RUN_EXPERIMENTS`; every locked plan is then run with bounded workers.
 - [Parameter-study figure collection](revision/tuning_figures/continual_tuning_figures.pdf):
   vector PDF plots, with individual PDFs and 350-dpi PNGs beside it.
 - [Methods and reviewer coverage](revision/MANUSCRIPT_NOTES.md): text to adapt for
@@ -78,8 +92,11 @@ acoustic speech-recognition pipeline is introduced.
 `revision/core.py` calls the existing `pyac` simulator directly. `studies.py` runs
 the primary studies; `followup.py` contains the acquisition-based exposure
 comparison; `report.py` renders the figures and summaries. `run.py` is a bounded
-local process runner with configuration-keyed checkpoints. The notebook uses
-these functions rather than duplicating simulation code.
+local process runner with configuration-keyed checkpoints. The notebooks use
+these functions rather than duplicating simulation code. The latest experiment
+worker is `revision/joint_followup.py`; its report and artifact verification are
+`followup_report.py` and `followup_artifacts.py`. The earlier `followup.py` remains
+the original acquisition-stopping experiment.
 
 The earlier [paper.ipynb](paper.ipynb), its three helper modules and `artifacts/`
 preserve the first-submission figures, summaries and recordings as reference

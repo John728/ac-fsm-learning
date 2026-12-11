@@ -1,0 +1,444 @@
+[
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.001_e10",
+      "beta": 0.001,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.0015_e10",
+      "beta": 0.0015,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.002_e10",
+      "beta": 0.002,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.0025_e10",
+      "beta": 0.0025,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.003_e10",
+      "beta": 0.003,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.0015_e20",
+      "beta": 0.0015,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.002_e20",
+      "beta": 0.002,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.0025_e20",
+      "beta": 0.0025,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.0015_e30",
+      "beta": 0.0015,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.002_e30",
+      "beta": 0.002,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.003_e30",
+      "beta": 0.003,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.001_e40",
+      "beta": 0.001,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.0015_e40",
+      "beta": 0.0015,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "sqrt0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "sqrt"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "sqrt0.006_e20",
+      "beta": 0.006,
+      "epochs": 20,
+      "schedule": "sqrt"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.001_e10",
+      "beta": 0.001,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.0015_e10",
+      "beta": 0.0015,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.002_e10",
+      "beta": 0.002,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.0025_e10",
+      "beta": 0.0025,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.003_e10",
+      "beta": 0.003,
+      "epochs": 10,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.0015_e20",
+      "beta": 0.0015,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.002_e20",
+      "beta": 0.002,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.0025_e20",
+      "beta": 0.0025,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.0015_e30",
+      "beta": 0.0015,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.002_e30",
+      "beta": 0.002,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.003_e30",
+      "beta": 0.003,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.001_e40",
+      "beta": 0.001,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.0015_e40",
+      "beta": 0.0015,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "sqrt0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "sqrt"
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "sqrt0.006_e20",
+      "beta": 0.006,
+      "epochs": 20,
+      "schedule": "sqrt"
+    },
+    "noise_trials": 3
+  }
+]

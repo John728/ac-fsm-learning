@@ -1,0 +1,114 @@
+[
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "base50_r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant",
+      "base_epochs": 50
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "base50_r0.002_e20",
+      "beta": 0.002,
+      "epochs": 20,
+      "schedule": "constant",
+      "base_epochs": 50
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "base50_r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant",
+      "base_epochs": 50
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "r0.001_e40_out0.2",
+      "beta": 0.001,
+      "epochs": 40,
+      "schedule": "constant",
+      "output": 0.2
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "base50_r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant",
+      "base_epochs": 50
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "base50_r0.002_e20",
+      "beta": 0.002,
+      "epochs": 20,
+      "schedule": "constant",
+      "base_epochs": 50
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "base50_r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant",
+      "base_epochs": 50
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "r0.001_e40_out0.2",
+      "beta": 0.001,
+      "epochs": 40,
+      "schedule": "constant",
+      "output": 0.2
+    },
+    "noise_trials": 3
+  }
+]

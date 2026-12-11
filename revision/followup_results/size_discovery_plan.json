@@ -1,0 +1,62 @@
+[
+  {
+    "task": "lexical",
+    "phase": "size_discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "n4000k60_r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant",
+      "n": 4000,
+      "k": 60
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "size_discovery",
+    "seed": 57001,
+    "order_seed": 67001,
+    "condition": {
+      "name": "n4000k60_r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant",
+      "n": 4000,
+      "k": 60
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "size_discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "n4000k60_r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant",
+      "n": 4000,
+      "k": 60
+    },
+    "noise_trials": 3
+  },
+  {
+    "task": "lexical",
+    "phase": "size_discovery",
+    "seed": 57002,
+    "order_seed": 67002,
+    "condition": {
+      "name": "n4000k60_r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant",
+      "n": 4000,
+      "k": 60
+    },
+    "noise_trials": 3
+  }
+]

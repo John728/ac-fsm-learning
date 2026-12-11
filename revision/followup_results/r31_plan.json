@@ -1,0 +1,362 @@
+[
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59001,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59002,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59003,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59004,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59005,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59001,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59002,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59003,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59004,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59005,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59001,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59002,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59003,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59004,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "last_symbol",
+    "seed": 59005,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59001,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59002,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59003,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59004,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59005,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59001,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59002,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59003,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59004,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59005,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59001,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59002,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59003,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59004,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "parity",
+    "seed": 59005,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59001,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59002,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59003,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59004,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59005,
+    "core_rate": 0.003,
+    "name": "original",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59001,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59002,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59003,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59004,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59005,
+    "core_rate": 0.0001,
+    "name": "reduced",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59001,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59002,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59003,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59004,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  },
+  {
+    "task": "r31",
+    "automaton": "mod3",
+    "seed": 59005,
+    "core_rate": 0,
+    "name": "frozen_random",
+    "epochs": 50
+  }
+]

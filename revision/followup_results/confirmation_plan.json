@@ -1,0 +1,262 @@
+[
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58001,
+    "order_seed": 68001,
+    "condition": {
+      "name": "r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58001,
+    "order_seed": 68001,
+    "condition": {
+      "name": "r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58001,
+    "order_seed": 68001,
+    "condition": {
+      "name": "r0.0015_e40",
+      "beta": 0.0015,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58001,
+    "order_seed": 68001,
+    "condition": {
+      "name": "r0.002_e30",
+      "beta": 0.002,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58002,
+    "order_seed": 68002,
+    "condition": {
+      "name": "r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58002,
+    "order_seed": 68002,
+    "condition": {
+      "name": "r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58002,
+    "order_seed": 68002,
+    "condition": {
+      "name": "r0.0015_e40",
+      "beta": 0.0015,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58002,
+    "order_seed": 68002,
+    "condition": {
+      "name": "r0.002_e30",
+      "beta": 0.002,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58003,
+    "order_seed": 68003,
+    "condition": {
+      "name": "r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58003,
+    "order_seed": 68003,
+    "condition": {
+      "name": "r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58003,
+    "order_seed": 68003,
+    "condition": {
+      "name": "r0.0015_e40",
+      "beta": 0.0015,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58003,
+    "order_seed": 68003,
+    "condition": {
+      "name": "r0.002_e30",
+      "beta": 0.002,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58004,
+    "order_seed": 68004,
+    "condition": {
+      "name": "r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58004,
+    "order_seed": 68004,
+    "condition": {
+      "name": "r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58004,
+    "order_seed": 68004,
+    "condition": {
+      "name": "r0.0015_e40",
+      "beta": 0.0015,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58004,
+    "order_seed": 68004,
+    "condition": {
+      "name": "r0.002_e30",
+      "beta": 0.002,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58005,
+    "order_seed": 68005,
+    "condition": {
+      "name": "r0.003_e20",
+      "beta": 0.003,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58005,
+    "order_seed": 68005,
+    "condition": {
+      "name": "r0.001_e20",
+      "beta": 0.001,
+      "epochs": 20,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58005,
+    "order_seed": 68005,
+    "condition": {
+      "name": "r0.0015_e40",
+      "beta": 0.0015,
+      "epochs": 40,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  },
+  {
+    "task": "lexical",
+    "phase": "confirmation",
+    "seed": 58005,
+    "order_seed": 68005,
+    "condition": {
+      "name": "r0.002_e30",
+      "beta": 0.002,
+      "epochs": 30,
+      "schedule": "constant"
+    },
+    "noise_trials": 10
+  }
+]

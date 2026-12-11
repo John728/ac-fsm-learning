@@ -1,0 +1,16 @@
+{
+  "runs": 111,
+  "individual_checkpoints_present": false,
+  "method": "Fresh notebook kernel with copied sources, pyac dependency, lexicon, locked plans and packed records; no prior campaign results",
+  "png_files": 8,
+  "pdf_files": 9,
+  "all_figures_byte_identical": true,
+  "tables_byte_identical": true,
+  "source_sha256": {
+    "joint_followup.py": "345eeda380dcba01ce7b6b23bd22e5e7c69ddc7af7f9f1b5fc51abaa933c7779",
+    "build_followup_notebook.py": "d62da5bbd671984fdc8ab085c6aa0f798a33f388dc3b97c7ffeafc8d2e04dd65",
+    "followup.py": "4afb6111df34add714a6f819cde1f6b92b793d86abdf31373de07d253ec14142",
+    "followup_report.py": "f6cf235ea6436107f2a29cbd7db9c59ee47df07517185e91aadb2fba774cf913",
+    "followup_artifacts.py": "7a33c1c848f8fae587539618a63e222fbe74a294387264e609c959c29f11cc38"
+  }
+}

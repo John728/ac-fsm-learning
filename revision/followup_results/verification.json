@@ -1,0 +1,15 @@
+{
+  "runs": 111,
+  "tasks": {
+    "lexical": 66,
+    "r31": 45
+  },
+  "configuration_coverage": "Exact equality with all declared plans",
+  "sources": "Every executed source hash is present in source ZIP",
+  "pairing": "All lexical conditions share identical trained base weights within seed/area configuration/base budget, and addition order within seed",
+  "populations": "Sorted unique caps; all centroid decoding and loop matrices recomputed from recorded neuron IDs",
+  "frozen_control": "R3.1 frozen-core training caps identical at all three checkpoints",
+  "label_invariance": "All three tasks have identical State caps on all shared training, unseen and loop histories at every checkpoint; only terminal labels differ",
+  "selection": "Frozen discovery keys; five independent confirmation network/order pairs",
+  "size_selection": "Separate enlargement screen; confirmation only when its prospective joint targets pass"
+}

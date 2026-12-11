@@ -1,0 +1,6 @@
+{
+  "command": "python -m pytest checks -q",
+  "passed": 36,
+  "failed": 0,
+  "result": "36 passed in 14.66s"
+}

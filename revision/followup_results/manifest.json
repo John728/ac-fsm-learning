@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "experiment_parent_commit": "d89aab4fc2d2c7090a63f2ee7cfcccb1b435abea",
+  "pyac_commit": "2ac1e3bdd7aa1d50c4fdb5ce127fb1ad8d8a4f51",
+  "python": "3.14.8",
+  "pyac_working_tree_clean": true,
+  "input_sha256": {
+    "artifacts/lexicon.json": "06588052dce05b7cee3fbca8c438d84b5d4bb35cc3b559ba3fb08e71f003af2c",
+    "requirements.txt": "424274bc9d6c56e3ad07831ea098ee42a3c63a728b578015b6212d46b6adc539"
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9",
+    "nbformat": "5.11.0",
+    "nbclient": "0.11.0"
+  },
+  "verification": {
+    "runs": 111,
+    "tasks": {
+      "lexical": 66,
+      "r31": 45
+    },
+    "configuration_coverage": "Exact equality with all declared plans",
+    "sources": "Every executed source hash is present in source ZIP",
+    "pairing": "All lexical conditions share identical trained base weights within seed/area configuration/base budget, and addition order within seed",
+    "populations": "Sorted unique caps; all centroid decoding and loop matrices recomputed from recorded neuron IDs",
+    "frozen_control": "R3.1 frozen-core training caps identical at all three checkpoints",
+    "label_invariance": "All three tasks have identical State caps on all shared training, unseen and loop histories at every checkpoint; only terminal labels differ",
+    "selection": "Frozen discovery keys; five independent confirmation network/order pairs",
+    "size_selection": "Separate enlargement screen; confirmation only when its prospective joint targets pass"
+  },
+  "artifact_sha256": {
+    "continual_finetuning_and_r31.ipynb": "422863810957eeac9367443ed376eddf6dd72c7cbd6e1f20d7d853425bdab090",
+    "revision/FOLLOWUP_PROTOCOL.md": "9f29776d15521c52b5531536d7fdf0b7659a10e1bf5dc6bf91f8decf6c7ba0e8",
+    "revision/FOLLOWUP_SYNTHESIS.md": "5d8ee4c6aef2695ab818280ce0d760a571dff2850e9fa7c03f49ae5fa0efb78d",
+    "revision/followup_figures/01_joint_discovery.pdf": "05ad8eeed3b9614509459680c660e8f0ca64d1224d2779d45f24e33cef17595e",
+    "revision/followup_figures/01_joint_discovery.png": "203ee188e526388e5d80908ace3a9d6d7878db3719d0bebf61916f2c7834f432",
+    "revision/followup_figures/02_joint_confirmation.pdf": "5ccaf50f3cab864f7e35efe2ef75cde51be700c4bdca508b811556e783548ea1",
+    "revision/followup_figures/02_joint_confirmation.png": "75b4e82bb0822051c999e30a840cf804bb80b2407e9dacdebcf5f875075aec52",
+    "revision/followup_figures/03_r31_behavior.pdf": "bbed66700377fc82e1c3807fb98d6b848dd0a0bec81be10b63d3c1d82761f528",
+    "revision/followup_figures/03_r31_behavior.png": "e88d47dbbd93d12962904cec26e078486d0a774f8f8efcea30ed978dff26b70d",
+    "revision/followup_figures/04_r31_state_decoding.pdf": "9b567280d583fb193890221d28df0fa60cf6d3a57f352303b5219de29350e3d3",
+    "revision/followup_figures/04_r31_state_decoding.png": "ac7b1d1e7a73d022365d6c899561b8b819a921639a2ebe0211f5764f695a6e1b",
+    "revision/followup_figures/05_r31_convergence.pdf": "d91c1fcd7d9c77b5d1f11d752b3aa583061047892ad03ac0c026d71e503623b6",
+    "revision/followup_figures/05_r31_convergence.png": "3f28a7e81cefe489816f99b2b326e6d526b3b4f74f3b61eb7091b44197936513",
+    "revision/followup_figures/06_r31_matched_histories.pdf": "5019e36f561e3396426ee55c798cbaa023218f0db09dd8478f4df9fb3d177911",
+    "revision/followup_figures/06_r31_matched_histories.png": "6de047e8b07307f7f901ac528dee5177f4569f81c1f67b90357f0587c7b69c91",
+    "revision/followup_figures/07_r31_cycle_populations.pdf": "b534952e784498c407c344ca720966dca3566324cc6c7ab35fc6755014690eac",
+    "revision/followup_figures/07_r31_cycle_populations.png": "ff7e6c40d158994e11b6f2c960fe247a0b0702c8f7927cb13b37462e880d35d5",
+    "revision/followup_figures/08_proportional_size.pdf": "8fc48289b6502d36addd548624bd70963153a6a855e11c42b37cf5097acb57a6",
+    "revision/followup_figures/08_proportional_size.png": "3e6e1242f4ab0746cf3cc74ac6d6a6891c5ae28b215bc2ce3300e9fd35d58a6c",
+    "revision/followup_figures/followup_figures.pdf": "1c3cc461e53dabd958f8a2d078fddd6b0bad11f444c07728efaa2509ec2ec1fa",
+    "revision/followup_results/additional_discovery_plan.json": "e79cfb211482cb03066b80cc427ad9e726d293f936ccf25eda26d7ce27c83446",
+    "revision/followup_results/checks.json": "2dddd523036d18a97e029dede9568c8fec9fe0cd903df56fbc8a2982b8c03df4",
+    "revision/followup_results/confirmation_plan.json": "25673d1267fd74c594e2fa994d656e8873d1b01f82fe56308e5cc4f7370b41b0",
+    "revision/followup_results/contrasts.json": "5a11f8a2218a3f87ab1c953dbec77981ead47e92c7fdad1106bad5acbf0bcf6d",
+    "revision/followup_results/discovery_plan.json": "a255a889e1c52aa98eeca9b83383aa5830836b616091da75c33b41d91c9ec523",
+    "revision/followup_results/executed_sources.zip": "d401f01319aeb65b273cc185aaced045d8f6e3190fe2481d2b9aee167c53620d",
+    "revision/followup_results/notebook_execution.json": "03334bf38c2b4061f5863de4a76b5518446574e87b3488f46e24d1b6fb977526",
+    "revision/followup_results/pdf_inspection.json": "21e962ce52cc06a4f1fddb41801047e026eb446e68773d2ab0b559b35ac7a5d6",
+    "revision/followup_results/portable_verification.json": "1534c6d2026817281a36ecb7489186020c55bd85e9056cebb6217dac24009ca9",
+    "revision/followup_results/r31_plan.json": "3fbb11383cfe4454c53c61912f64efe476233840d0118f7cc4c875f479a8867d",
+    "revision/followup_results/runs.json.gz": "528a600468e79e8580b18c35317b084d66860fc9d92bb2babbf9e14b202d5738",
+    "revision/followup_results/selection.json": "96f4da4dc9f989eadae3b49c2498ba6ea2a997cda5e1235559a5209ac39d658c",
+    "revision/followup_results/size_discovery_plan.json": "b7a96403b62dfd2085745c9238eea1ee826c5b6d6d84a7a8ed6483fc71a9654c",
+    "revision/followup_results/size_selection.json": "be3bf5181786d0d554a1660b11135ec5c22bf4196b4cb493650d4aa36d8af835",
+    "revision/followup_results/summary.json": "c4893e421d7436da05ebcae93177159ba7ca80ade1d7f5822042cf9feca93172",
+    "revision/followup_results/verification.json": "d206e79e86983e8c95226dbae34a919ad9425e155b08e22a1e5b6cf9273884b2"
+  },
+  "current_source_sha256": {
+    "revision/build_followup_notebook.py": "d62da5bbd671984fdc8ab085c6aa0f798a33f388dc3b97c7ffeafc8d2e04dd65",
+    "revision/followup.py": "4afb6111df34add714a6f819cde1f6b92b793d86abdf31373de07d253ec14142",
+    "revision/followup_artifacts.py": "7a33c1c848f8fae587539618a63e222fbe74a294387264e609c959c29f11cc38",
+    "revision/followup_report.py": "f6cf235ea6436107f2a29cbd7db9c59ee47df07517185e91aadb2fba774cf913",
+    "revision/joint_followup.py": "345eeda380dcba01ce7b6b23bd22e5e7c69ddc7af7f9f1b5fc51abaa933c7779"
+  }
+}

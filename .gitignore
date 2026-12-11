@@ -14,3 +14,4 @@ revision/results/*.tmp
 revision/results/*.lock
 revision/tuning_results/checkpoints/
 revision/tuning_results/lexical_checkpoints/
+revision/followup_results/checkpoints/
