@@ -1,0 +1,27 @@
+[
+  {
+    "task": "chain",
+    "seed": 62001,
+    "noise_trials": 10
+  },
+  {
+    "task": "chain",
+    "seed": 62002,
+    "noise_trials": 10
+  },
+  {
+    "task": "chain",
+    "seed": 62003,
+    "noise_trials": 10
+  },
+  {
+    "task": "chain",
+    "seed": 62004,
+    "noise_trials": 10
+  },
+  {
+    "task": "chain",
+    "seed": 62005,
+    "noise_trials": 10
+  }
+]

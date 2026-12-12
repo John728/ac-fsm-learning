@@ -1,0 +1,12 @@
+{
+  "pages": 5,
+  "renderer": "Poppler, 1400px",
+  "inspected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "issues": "Page 3 legend moved below data; all final panels legible and unclipped"
+}

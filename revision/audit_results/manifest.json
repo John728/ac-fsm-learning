@@ -1,0 +1,60 @@
+{
+  "verification": {
+    "jobs": 35,
+    "conditions": 60,
+    "lexical_conditions": 20,
+    "capacity_conditions": 5,
+    "dfa_conditions": 20,
+    "chain_conditions": 15,
+    "actual_recorded_dfa_populations": 87120
+  },
+  "pyac_commit": "2ac1e3bdd7aa1d50c4fdb5ce127fb1ad8d8a4f51",
+  "environment": {
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9",
+    "nbformat": "5.11.0",
+    "nbclient": "0.11.0"
+  },
+  "artifact_sha256": {
+    "revision/AUDIT_PROTOCOL.md": "66f143429c831a2aac9d109ab2b62843aacbd6f4988b6a5c4bf10d01c0f3ef0e",
+    "revision/AUDIT_SYNTHESIS.md": "3106da5bd729ab10e67f6182d3b6aa5f26b674a7ccb7bec3e7a32b008d0ff72c",
+    "revision/REVIEWER_RESPONSE_MAP.md": "cdbcd8c56a286af370b2e4c05d8eecb0a8cea9cfb3547ea1883390a569532de6",
+    "revision/audit_figures/01_retention_controls.pdf": "ca1b4de4e3ded1b6cdfbe4a02e9d8839c01782c03f57f77ee9755964dd388b89",
+    "revision/audit_figures/01_retention_controls.png": "e34eee5a4c39d2ddeb43fb1283f5cc263bd3286f670f0fcfa88e7440e44efc27",
+    "revision/audit_figures/02_capacity_rate.pdf": "dbd0cf379eeba1de5f262732930f41f9a7760d11edeb91977e9a3df6ab275d57",
+    "revision/audit_figures/02_capacity_rate.png": "50d73a84fc3d82a9349e880e6e7178e34dd99d52c1e59e82c3407d07adc7e166",
+    "revision/audit_figures/03_two_symbol_dfa.pdf": "18af4e7879e74a6ecb30416f353a1f67207be873895e83b3a6437e60346da024",
+    "revision/audit_figures/03_two_symbol_dfa.png": "f2141049e9e90063905796e8432aa3b48428034e9bc55855306d88fcee596175",
+    "revision/audit_figures/04_nested_chain.pdf": "463ddc0c3bf9c8b7f32dc83e32afa9970914f9a0fe9a88add093155a5470b31d",
+    "revision/audit_figures/04_nested_chain.png": "ffcc0fd4d82e925af4d18da0f62d28d59db78cbe09b162af02735ec501fc1176",
+    "revision/audit_figures/05_observed_suffix_states.pdf": "7a75efd124e63814b50ed85016c91f2365ba7fd4df3dfc45ee1a5c399151ddc8",
+    "revision/audit_figures/05_observed_suffix_states.png": "e662513d5e4d028c31865bc25b8c47edc65c19066923bcc93be1cb45c7ab40a1",
+    "revision/audit_figures/reviewer_audit_figures.pdf": "468cef6f07563d347115a7f6b8ca2e3b3282d7d3338f5fcc52b3bb55a5acabaf",
+    "revision/audit_results/chain_plan.json": "0686a7f7870dd1fd6ba0d6b8ff93c68f45194f2d63a14f48f18ceb00ef720091",
+    "revision/audit_results/chain_runs.json.gz": "f15581b9e3fa014c0a2e75095826efaecffab042e82bad55db81b2e47f33dea5",
+    "revision/audit_results/checks.json": "6e032b955b49db571f64bb8a2679602b8053ed2e80eac44fa624267809a9f4bb",
+    "revision/audit_results/executed_sources.zip": "3f5168f45c75dff21b92ab340159bcc40cfdecf11418f90dd13c87a1aad43c18",
+    "revision/audit_results/notebook_execution.json": "4b9bb359e8b01113c48ea0d3ae04744868f2289b78c40b79129262f80d14f7aa",
+    "revision/audit_results/pdf_inspection.json": "b35d9833f3c5c5b8a9eaa0b374335badf33b2b9ce84c5be63569c83e7d0be272",
+    "revision/audit_results/plan.json": "f7b33bf9acff02af20246e47530b4a14daf1482e8ace4b86cf1fc208dced7a19",
+    "revision/audit_results/portable_verification.json": "157884fa29da2ce6848c92a62f1d450ad53cc8fde72fda0cdb823a01b9146752",
+    "revision/audit_results/readout_plan.json": "e1e8e3fd1cc011117180554af51975176da36b3d3b4983e2b8d930ffe2d12b07",
+    "revision/audit_results/readout_runs.json.gz": "dd1821c0cf938b64f4b5f542b2e5d9541cec8284433cd74fbdc3f098005245ae",
+    "revision/audit_results/runs.json.gz": "a6e4a3859c8aa00114af63f84f87223482d4a6b6ef77099e78ac2f0ec2ca4a32",
+    "revision/audit_results/summary.json": "ec3c2ea3914eb607e01554afe721f1c0c6a3367dc81efdb3718475ab274d7c92"
+  },
+  "current_source_sha256": {
+    "revision/reviewer_audit.py": "dbe934a8aa21dc6570e84a35b97874a786f972565e2f7f39250fe0c4341981d6",
+    "revision/audit_chain.py": "3a5eafdab7bc3c3e17a0052ed108d1bae611c96f8a175ff3e25d0ab565b86863",
+    "revision/audit_readout.py": "1cc0e7f76723d52bac004fbe803f6fd6306b2223487b5579706bd01fdd0258d0",
+    "revision/audit_report.py": "065b90703786d872221253e76c47eda0d852cac36748c196241bdf7b512de0b5",
+    "revision/audit_artifacts.py": "0553dde116a0cc618ddeb6d55c548efaa4915068049aa1af5bf95070d19fd9f5",
+    "revision/build_audit_notebook.py": "3b66487a9143ac84effae57da2363bc7376145275ea86c171bc578c232be649f"
+  },
+  "input_sha256": {
+    "artifacts/lexicon.json": "06588052dce05b7cee3fbca8c438d84b5d4bb35cc3b559ba3fb08e71f003af2c",
+    "revision/results/runs.json.gz": "4a801bbfb6d3f6073f64ab743a5a39093edc2c1d819e363b6c75a915a5b597b7",
+    "revision/followup_results/runs.json.gz": "528a600468e79e8580b18c35317b084d66860fc9d92bb2babbf9e14b202d5738"
+  }
+}

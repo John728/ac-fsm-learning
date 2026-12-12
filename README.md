@@ -1,5 +1,13 @@
 # Continual finite-state learning with interpretable neuronal assemblies
 
+Open **[reviewer_audit.ipynb](reviewer_audit.ipynb)** for the final reviewer-by-reviewer
+audit and targeted checks: trained-core freezing, readout learning rate, gentler
+state-capacity learning, a two-symbol automaton, and a literal nested phoneme
+chain. See [AUDIT_SYNTHESIS.md](revision/AUDIT_SYNTHESIS.md) for measured findings
+and [REVIEWER_RESPONSE_MAP.md](revision/REVIEWER_RESPONSE_MAP.md) for all numbered
+comments, exact claim limits, and remaining manuscript edits. The separate
+[AUDIT_PROTOCOL.md](revision/AUDIT_PROTOCOL.md) identifies the adaptive readout check.
+
 Open **[continual_finetuning_and_r31.ipynb](continual_finetuning_and_r31.ipynb)** for
 the latest joint retention/noise tuning and the direct R3.1 test of converging
 histories and counting cycles. It includes all exploratory settings, frozen
@@ -35,11 +43,11 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e ../pyac
 python -m pip install -r requirements.txt
-jupyter lab continual_finetuning_and_r31.ipynb
+jupyter lab reviewer_audit.ipynb
 ```
 
 Use `jupyter lab continual_tuning.ipynb` to open the parameter follow-up instead.
-All three revision notebooks normally read their portable saved results and regenerate figures.
+All four revision notebooks normally read their portable saved results and regenerate figures.
 The follow-up plans and all measured runs live in `revision/tuning_results/`;
 its design is recorded in [TUNING_PROTOCOL.md](revision/TUNING_PROTOCOL.md).
 For a fresh recomputation, move both `runs.json.gz` and `lexical_runs.json.gz`
@@ -59,6 +67,13 @@ NumPy/SciPy. `revision/PROTOCOL.md` records the data generation, budgets, contro
 choices, including the separately declared exposure follow-up.
 
 ## Results and figures
+
+- [Final audit figure collection](revision/audit_figures/reviewer_audit_figures.pdf):
+  five vector figures with individual PDFs and 350-dpi PNGs alongside them.
+  `revision/audit_results/` contains all 60 conditions, execution sources, plans
+  and integrity manifest. Default notebook execution uses these saved archives;
+  fresh training requires moving `runs.json.gz`, `chain_runs.json.gz` and
+  `readout_runs.json.gz` out of that directory before enabling `RUN_EXPERIMENTS`.
 
 - [Latest follow-up figure collection](revision/followup_figures/followup_figures.pdf):
   vector PDFs and 350-dpi PNGs; rates/exposure, proportional size, R3.1 behavior,

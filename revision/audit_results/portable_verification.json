@@ -1,0 +1,22 @@
+{
+  "archive_only_regeneration": true,
+  "individual_checkpoints_present": false,
+  "byte_identical_figures_and_summary": 12,
+  "figure_count": 11,
+  "summary_count": 1,
+  "pyac_dependency": "2ac1e3b",
+  "all_expected_hashes": {
+    "revision/audit_figures/03_two_symbol_dfa.png": "f2141049e9e90063905796e8432aa3b48428034e9bc55855306d88fcee596175",
+    "revision/audit_figures/02_capacity_rate.pdf": "dbd0cf379eeba1de5f262732930f41f9a7760d11edeb91977e9a3df6ab275d57",
+    "revision/audit_figures/reviewer_audit_figures.pdf": "468cef6f07563d347115a7f6b8ca2e3b3282d7d3338f5fcc52b3bb55a5acabaf",
+    "revision/audit_figures/01_retention_controls.pdf": "ca1b4de4e3ded1b6cdfbe4a02e9d8839c01782c03f57f77ee9755964dd388b89",
+    "revision/audit_figures/05_observed_suffix_states.pdf": "7a75efd124e63814b50ed85016c91f2365ba7fd4df3dfc45ee1a5c399151ddc8",
+    "revision/audit_figures/01_retention_controls.png": "e34eee5a4c39d2ddeb43fb1283f5cc263bd3286f670f0fcfa88e7440e44efc27",
+    "revision/audit_figures/02_capacity_rate.png": "50d73a84fc3d82a9349e880e6e7178e34dd99d52c1e59e82c3407d07adc7e166",
+    "revision/audit_figures/03_two_symbol_dfa.pdf": "18af4e7879e74a6ecb30416f353a1f67207be873895e83b3a6437e60346da024",
+    "revision/audit_figures/04_nested_chain.png": "ffcc0fd4d82e925af4d18da0f62d28d59db78cbe09b162af02735ec501fc1176",
+    "revision/audit_figures/04_nested_chain.pdf": "463ddc0c3bf9c8b7f32dc83e32afa9970914f9a0fe9a88add093155a5470b31d",
+    "revision/audit_figures/05_observed_suffix_states.png": "e662513d5e4d028c31865bc25b8c47edc65c19066923bcc93be1cb45c7ab40a1",
+    "revision/audit_results/summary.json": "ec3c2ea3914eb607e01554afe721f1c0c6a3367dc81efdb3718475ab274d7c92"
+  }
+}

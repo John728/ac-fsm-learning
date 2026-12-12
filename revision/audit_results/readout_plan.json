@@ -1,0 +1,42 @@
+[
+  {
+    "task": "ends_ab_readout",
+    "seed": 61001,
+    "name": "lower_output",
+    "core_rate": 0.003,
+    "output_rate": 0.1,
+    "epochs": 50
+  },
+  {
+    "task": "ends_ab_readout",
+    "seed": 61002,
+    "name": "lower_output",
+    "core_rate": 0.003,
+    "output_rate": 0.1,
+    "epochs": 50
+  },
+  {
+    "task": "ends_ab_readout",
+    "seed": 61003,
+    "name": "lower_output",
+    "core_rate": 0.003,
+    "output_rate": 0.1,
+    "epochs": 50
+  },
+  {
+    "task": "ends_ab_readout",
+    "seed": 61004,
+    "name": "lower_output",
+    "core_rate": 0.003,
+    "output_rate": 0.1,
+    "epochs": 50
+  },
+  {
+    "task": "ends_ab_readout",
+    "seed": 61005,
+    "name": "lower_output",
+    "core_rate": 0.003,
+    "output_rate": 0.1,
+    "epochs": 50
+  }
+]
