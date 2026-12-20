@@ -8,7 +8,7 @@ With NumPy and Matplotlib installed, the following exports the corrected vector 
 python -m revision.manuscript
 ```
 
-The notebook additionally uses Jupyter and Poppler's `pdftoppm`. The original per-run files for the sweeps in Figs. 2 and 4 are unavailable. Their archived summaries suffice for redraws. The newer five-pair controls are independent measurements. Keep their sample sizes and results separate.
+The notebook additionally uses Jupyter and Poppler’s `pdftoppm` and `pdftocairo`. The inline previews are PNGs. For vector zoom, open the PDFs or the matching SVG exports in `output/svg/`. The original per-run files for the sweeps in Figs. 2 and 4 are unavailable. Their archived summaries suffice for redraws. The newer five-pair controls are independent measurements. Keep their sample sizes and results separate.
 
 ## 1 · Circuit
 

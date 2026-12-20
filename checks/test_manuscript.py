@@ -50,6 +50,7 @@ def test_pdf_exports(tmp_path):
         path = export(index, tmp_path)
         assert path.name == name + ".pdf"
         assert path.read_bytes().startswith(b"%PDF-")
+        assert b"/Subtype /Image" not in path.read_bytes()
 
 
 def test_schedule_panel():

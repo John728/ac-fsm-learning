@@ -202,6 +202,9 @@ def campus():
         cax=panel(fig, x, 36.76, w, 10.32),
         orientation="horizontal",
     )
+    # Matplotlib rasterises long colour scales by default, even in PDF files.
+    bar.solids.set_rasterized(False)
+    bar.solids.set_edgecolor("face")
     bar.ax.tick_params(labelsize=9)
     bar.set_label("State and Output population overlap", size=10)
     return fig
