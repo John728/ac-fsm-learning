@@ -2,7 +2,7 @@
 
 [Run this notebook](manuscript_figures.ipynb) from the repository root. Its five previews are rasterisations of the five vector files in [figures/](figures/). Use those PDFs directly with the existing TeX paths. Keep the spelling of `state_emergance.pdf` unless you also change the TeX. The older `paper.ipynb` is a historical reconstruction.
 
-With NumPy and Matplotlib installed, the following regenerates all five plots from tracked data.
+With NumPy and Matplotlib installed, the following exports the corrected vector artwork for Fig. 1 and redraws Figs. 2–5 from tracked data. Page dimensions match the original manuscript PDFs. Figure 3 shares a horizontal label between (a) and (b) to accommodate the additional panel.
 
 ```bash
 python -m revision.manuscript
@@ -12,7 +12,7 @@ The notebook additionally uses Jupyter and Poppler's `pdftoppm`. The original pe
 
 ## 1 · Circuit
 
-[Core_Model.pdf](figures/Core_Model.pdf) shows all six fibres in [the model](revision/core.py). The State self-loop and delayed State input to Transition are distinct. Output receives the terminal Transition and State populations. No Output fibre returns to the core.
+[Core_Model.pdf](figures/Core_Model.pdf) uses [the supplied vector artwork](artifacts/reference/core_model_O.pdf) with the State-to-Output subscript corrected to O. It shows all six fibres in [the model](revision/core.py). The State self-loop and delayed State input to Transition are distinct. Output receives the terminal Transition and State populations. No Output fibre returns to the core.
 
 ## 2 · State readability
 
