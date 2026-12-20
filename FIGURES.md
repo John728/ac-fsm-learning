@@ -42,8 +42,8 @@ At session ten, both models recognized the two new labels perfectly. Old-label a
 
 [robustness.pdf](figures/robustness.pdf) includes the [archived frozen control](artifacts/reference/2026-09-21-four-area-results.md). Shading denotes one reported SD. Three curves measure recognition. The fourth measures State overlap. With 20% random replacement, trained and frozen recognition were 88.3% and 32.9%. The separate whole-phoneme edit study favours edit-distance decoding. See [the study results](revision/SYNTHESIS.md) for those distinct perturbations.
 
-## 5 · A single lexical addition
+## 5 · History-dependent State populations and Output associations
 
-[phoneme_example.pdf](figures/phoneme_example.pdf) uses [recorded populations](revision/results/campus_populations.npz) from [the capture script](revision/capture_example.py). Both panels compare each successive prefix with the same six post-acquisition State populations and two fixed target codes. Dashed lines separate the four shared phonemes from the suffix. The horizontal line separates State from Output. Values are intersection size divided by 30.
+[phoneme_example.pdf](figures/phoneme_example.pdf) compares the same six histories within each of five networks before and after the eight-word extension block. The top panel shows the fraction of shared State neurons, including untrained suffix probes. The bottom panel shows mean overlap with two fixed Output codes. See the [audit](revision/CAMPUS_AUDIT.md) for controls, the training boundary and the [stored memberships](revision/results/campus_audit/).
 
-This is a separate single-addition illustration, seed 41100, 25 base epochs and 20 campus presentations. Both suffix populations were already evocable. Terminal campus target overlap rose from zero to one while the camp target remained readable at /P/. The example cannot demonstrate de novo suffix recruitment or estimate the eight-word batch average.
+The earlier single-word example is preserved in [the original capture](revision/results/campus_populations.npz). It tested only seed 41100 and added campus alone. The new figure uses a separate five-network rerun. Keep the original batch recognition percentages and new probe measurements explicitly distinguished.

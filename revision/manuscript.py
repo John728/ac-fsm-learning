@@ -131,82 +131,83 @@ def robustness(data):
     return fig
 
 
-def campus():
+def campus(mode="gated"):
+    """Paired overlap within each seed, followed by mean fixed-code readout."""
+    from revision.campus_report import SEEDS, figure_data
+
+    counts, targets = figure_data(mode)
     fig = page(440.39952, 624.759968)
-    x, w, h = 90.54375, 335.702645, 187.144197
-    labels = [
-        r"$q_{\rm [" + v + "]}$"
-        for v in (
-            "K",
-            r"K\cdot AE",
-            r"K\cdot AE\cdot M",
-            "camp",
-            r"camp\cdot AH",
-            "campus",
-        )
-    ] + ["Word 'camp'", "Word 'campus'"]
-    with (
-        np.load(DATA / "campus_populations.npz") as z,
-        plt.rc_context({"mathtext.fontset": "dejavusans"}),
-    ):
-        for key, letter, y in [("before", "a", 386.056397), ("after", "b", 97.786575)]:
-            ax = panel(fig, x, y, w, h)
-            vals = z[key]
-            cmap = plt.get_cmap("YlGnBu")
-            for (i, j), v in np.ndenumerate(vals):
-                ax.add_patch(
-                    Rectangle(
-                        (j - 0.5, i - 0.5), 1, 1, facecolor=cmap(v), edgecolor="none"
-                    )
-                )
-                ax.text(
-                    j,
-                    i,
-                    f"{v:.2f}",
-                    ha="center",
-                    va="center",
-                    fontsize=8.5,
-                    color="white" if v > 0.55 else "black",
-                    weight="bold" if v > 0.55 else "normal",
-                )
-            ticks = [
-                f"$t={i}$\n/{p}/"
-                for i, p in enumerate(["K", "AE", "M", "P", "AH", "S"], 1)
-            ]
-            ax.set(xlim=(-0.5, 5.5), ylim=(7.5, -0.5), xticks=range(6), yticks=range(8))
-            ax.set_xticklabels(ticks, size=9.2, weight="bold")
-            ax.set_yticklabels(labels, size=9.2, weight="bold")
-            for spine in ax.spines.values():
-                spine.set_visible(True)
-            ax.axvline(3.5, ls="--", lw=1.2, c="#dc2626")
-            ax.axhline(5.5, ls="--", c="#475569", lw=1)
-            for a, b, title, color in [
-                (-0.42, 3.44, "Reused prefix", "#1e40af"),
-                (3.56, 5.42, "Novel suffix", RED),
-            ]:
-                ax.plot([a, b], [-0.7, -0.7], clip_on=False, color=color, lw=1.6)
-                ax.text(
-                    (a + b) / 2,
-                    -1.08,
-                    title,
-                    ha="center",
-                    color=color,
-                    size=9,
-                    weight="bold",
-                )
-            ax.set_title(
-                f"({letter}) {key.capitalize()} extension learning", pad=36, size=11
+    x, w = 90.54375, 335.702645
+    cmap = plt.get_cmap("YlGnBu")
+    panels = [
+        (
+            np.vstack([counts / 30, counts.mean(0) / 30]),
+            [f"Seed {seed}" for seed in SEEDS] + ["Mean"],
+            386.056397,
+            187.144197,
+            "(a) State overlap before and after extension",
+        ),
+        (
+            targets,
+            ["camp, before", "camp, after", "campus, before", "campus, after"],
+            97.786575,
+            161.144197,
+            "(b) Mean overlap with Output target codes",
+        ),
+    ]
+    for index, (values, labels, y, h, title) in enumerate(panels):
+        ax = panel(fig, x, y, w, h)
+        n = len(labels)
+        for (i, j), v in np.ndenumerate(values):
+            ax.add_patch(
+                Rectangle((j - 0.5, i - 0.5), 1, 1, facecolor=cmap(v), edgecolor="none")
             )
+            ax.text(
+                j,
+                i,
+                f"{v:.2f}",
+                ha="center",
+                va="center",
+                fontsize=9,
+                color="white" if v > 0.55 else "black",
+                weight="bold" if v > 0.55 else "normal",
+            )
+        ticks = [
+            f"$t={i}$\n/{p}/" for i, p in enumerate(["K", "AE", "M", "P", "AH", "S"], 1)
+        ]
+        ax.set(xlim=(-0.5, 5.5), ylim=(n - 0.5, -0.5), xticks=range(6), yticks=range(n))
+        ax.set_xticklabels(ticks, size=9.2, weight="bold")
+        ax.set_yticklabels(labels, size=9.2)
+        if not index:
+            ax.get_yticklabels()[-1].set_weight("bold")
+        for spine in ax.spines.values():
+            spine.set_visible(True)
+        ax.axvline(3.5, ls="--", lw=1.2, c="#dc2626")
+        ax.axhline(1.5 if index else 4.5, ls="--", c="#475569", lw=1)
+        for a, b, label, color in [
+            (-0.42, 3.44, "Shared prefix", "#1e40af"),
+            (3.56, 5.42, "Added suffix", RED),
+        ]:
+            ax.plot([a, b], [-0.5 - 5 * n / h] * 2, clip_on=False, color=color, lw=1.6)
+            ax.text(
+                (a + b) / 2,
+                -0.5 - 13 * n / h,
+                label,
+                ha="center",
+                color=color,
+                size=9,
+                weight="bold",
+            )
+        ax.set_title(title, pad=36, size=11)
     bar = fig.colorbar(
         plt.cm.ScalarMappable(cmap=cmap),
         cax=panel(fig, x, 36.76, w, 10.32),
         orientation="horizontal",
     )
-    # Matplotlib rasterises long colour scales by default, even in PDF files.
     bar.solids.set_rasterized(False)
     bar.solids.set_edgecolor("face")
     bar.ax.tick_params(labelsize=9)
-    bar.set_label("State and Output population overlap", size=10)
+    bar.set_label("Normalised population overlap", size=10)
     return fig
 
 
