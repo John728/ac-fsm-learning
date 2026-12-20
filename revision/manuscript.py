@@ -48,12 +48,36 @@ def series(ax, x, values, label, color, fmt="o-", lw=2):
     ax.grid(ls=":", alpha=0.7)
 
 
-def capacity(data):
+def three_panels(*, compact=False):
+    """Use Figure 2 geometry, with an optional shorter height for page limits."""
+    if compact:
+        fig = page(424.771375, 583.748875)
+        return fig, [panel(fig, 47.059375, y, 370.512, 113) for y in (445, 250, 55)]
     fig = page(486.980875, 1052.596715)
     axes = [
         panel(fig, 47.996875, y, 399.168, 249.836269)
         for y in [777.560446, 420.294580, 63.028715]
     ]
+    return fig, axes
+
+
+def panel_legends(axes, *, compact=False):
+    for ax in axes:
+        ax.xaxis.label.set_size(11)
+        ax.yaxis.label.set_size(11)
+        ax.legend(
+            ncol=len(ax.get_legend_handles_labels()[1]),
+            columnspacing=1.1 if compact else 2.0,
+            frameon=False,
+            fontsize=9.5,
+            loc="upper center",
+            bbox_to_anchor=(0.5, -0.148 if not compact else -0.325),
+            borderaxespad=0,
+        )
+
+
+def capacity(data):
+    fig, axes = three_panels()
     for i, key in enumerate(["states", "alphabet"]):
         ax = axes[i]
         d = data[key]
@@ -95,15 +119,7 @@ def capacity(data):
     ax.set_title(
         r"(c) State Separation Margin vs. $|Q|$ ($|\Sigma|=8$)", size=12, pad=9
     )
-    for ax in axes:
-        ax.legend(
-            ncol=3,
-            frameon=False,
-            fontsize=9.5,
-            loc="upper center",
-            bbox_to_anchor=(0.5, -0.148),
-            borderaxespad=0,
-        )
+    panel_legends(axes)
     return fig
 
 
@@ -247,9 +263,9 @@ def streams():
     ]
 
 
-def extension():
-    fig = page(424.771375, 583.748875)
-    a, b, c = [panel(fig, 47.059375, y, 370.512, 126) for y in (433, 259, 55)]
+def extension(*, compact=False):
+    fig, axes = three_panels(compact=compact)
+    a, b, c = axes
     x = np.arange(10) / 10
     plastic = branch_data()[0.003]
     for key, label, color, fmt in [
@@ -257,17 +273,19 @@ def extension():
         ("acquisition", r"Extension acquisition ($A_{new}$)", GREEN, "s--"),
     ]:
         series(a, x, 100 * np.array([r[key] for r in plastic]), label, color, fmt, 2.2)
-    a.axhline(100 / 9, color=RED, ls="--", lw=0.8, label="Chance (1/9 = 11.1%)")
-    a.set_title("(a) Behavioural Retention and Acquisition", pad=8)
+    if compact:
+        a.lines[0].set_label("Base recognition")
+        a.lines[1].set_label("Extension acquisition")
+    a.axhline(100 / 9, color=GREY, ls=":", lw=1.5, label="Chance (11.1%)")
+    a.set_title("(a) Behavioural Retention and Acquisition", size=12, pad=9)
     a.set(ylabel="Accuracy (%)", ylim=(-2, 108), xticks=x, xlim=(-0.04, 0.94))
-    a.legend(loc="lower left", ncol=1, labelspacing=0.25)
+    a.set_xlabel(r"Shared prefix ratio $r=m/L$")
     series(b, x[1:], [r["prefix"] for r in plastic[1:]], "Shared prefix", BLUE, lw=2.2)
     series(b, x, [r["suffix"] for r in plastic], "After branching", RED, "s--")
     series(b, x, [r["old"] for r in plastic], "Old trajectories", GREEN, "^-.")
-    b.set_title("(b) Structural Reuse and Preservation", pad=8)
+    b.set_title("(b) Structural Reuse and Preservation", size=12, pad=9)
     b.set(ylabel="State overlap", ylim=(-0.06, 1.1), xticks=x, xlim=(-0.04, 0.94))
-    b.set_xlabel(r"Shared prefix ratio $r=m/L$ in (a) and (b)")
-    b.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.236), frameon=False)
+    b.set_xlabel(r"Shared prefix ratio $r=m/L$")
     scores = schedule_scores()
     for name, label, color, fmt in [
         ("baseline", "Original rate", RED, "o-"),
@@ -279,7 +297,7 @@ def extension():
         series(
             c, np.arange(11), np.c_[arr.mean(0), arr.std(0, ddof=1)], label, color, fmt
         )
-    c.set_title("(c) Successive Learning Without Replay", pad=8)
+    c.set_title("(c) Successive Learning Without Replay", size=12, pad=9)
     c.set(
         ylabel="All-label accuracy (%)",
         ylim=(0, 110),
@@ -287,16 +305,10 @@ def extension():
         xlabel="Learning session (0 = base training)",
         xlim=(-0.4, 10.4),
     )
-    c.legend(
-        loc="upper center",
-        ncol=4,
-        bbox_to_anchor=(0.5, -0.272),
-        columnspacing=1.1,
-        frameon=False,
-        borderaxespad=0,
-    )
-    for ax in (a, b, c):
-        ax.tick_params(labelsize=9.5)
+    if compact:
+        c.lines[1].set_label("Low fixed")
+        c.lines[2].set_label("Decreasing")
+    panel_legends(axes, compact=compact)
     return fig
 
 

@@ -68,3 +68,34 @@ def test_schedule_panel():
         ("frozen_random", 140),
     ]:
         assert np.isclose(scores[key][:, -1].mean(), hits / 140)
+
+
+def test_same_three_panel_layout():
+    import matplotlib.pyplot as plt
+
+    from revision.manuscript import STYLE, capacity, extension
+
+    data = json.loads((ROOT / "artifacts/published_summary.json").read_text())
+    with plt.rc_context(STYLE):
+        ref = capacity(data["capacity"])
+        revised = extension()
+        try:
+            np.testing.assert_allclose(ref.get_size_inches(), revised.get_size_inches())
+            assert len(ref.axes) == len(revised.axes) == 3
+            for a, b in zip(ref.axes, revised.axes):
+                np.testing.assert_allclose(
+                    a.get_position().bounds, b.get_position().bounds
+                )
+                assert a.title.get_size() == b.title.get_size()
+                assert a.xaxis.label.get_size() == b.xaxis.label.get_size()
+                assert a.yaxis.label.get_size() == b.yaxis.label.get_size()
+                legend = b.get_legend()
+                assert not legend.get_frame_on()
+                assert legend.get_bbox_to_anchor().y0 < b.bbox.y0
+                assert (
+                    legend.get_texts()[0].get_size()
+                    == a.get_legend().get_texts()[0].get_size()
+                )
+        finally:
+            plt.close(ref)
+            plt.close(revised)
