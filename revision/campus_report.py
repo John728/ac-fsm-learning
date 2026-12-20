@@ -65,13 +65,20 @@ def report(seed):
     return rows
 
 
-def figure_data(mode="gated"):
-    rows = [report(seed)[mode] for seed in SEEDS]
-    before = [report(seed)["before"]["target"] for seed in SEEDS]
-    after = [r["target"] for r in rows]
-    return np.array([r["state"] for r in rows]), np.stack([before, after]).mean(
-        axis=1
-    ).transpose(1, 0, 2).reshape(4, 6) / 30
+def figure_data():
+    """Compare each history to that network's final references, then average."""
+    panels = {"before": [], "after": []}
+    for seed in SEEDS:
+        with np.load(OUT / f"{seed}.npz") as data:
+            refs = data["gated_state"]
+            targets = data["before_targets"]
+            for key, stage in (("before", "before"), ("after", "gated")):
+                states = common(refs[:, None, :], data[stage + "_state"][None, :, :])
+                outputs = common(
+                    targets[:, None, :], data[stage + "_output"][None, :, :]
+                )
+                panels[key].append(np.vstack((states, outputs)) / refs.shape[1])
+    return {key: np.mean(values, axis=0) for key, values in panels.items()}
 
 
 if __name__ == "__main__":

@@ -52,16 +52,19 @@ def test_memberships_and_independent_capture():
 
 def test_plotted_values():
     saved = json.loads((OUT / "summary.json").read_text())
-    counts, targets = figure_data()
-    assert counts.shape == (5, 6) and targets.shape == (4, 6)
-    for i, seed in enumerate(SEEDS):
-        row = report(seed)
-        assert row == saved[str(seed)]
-        assert counts[i].tolist() == row["gated"]["state"]
-    for i, (word, mode) in enumerate(
-        [(0, "before"), (0, "gated"), (1, "before"), (1, "gated")]
-    ):
-        np.testing.assert_allclose(
-            targets[i],
-            np.mean([v[mode]["target"][word] for v in saved.values()], axis=0) / 30,
-        )
+    matrices = figure_data()
+    for seed in SEEDS:
+        assert report(seed) == saved[str(seed)]
+    for key, stage in (("before", "before"), ("after", "gated")):
+        expected = np.zeros((8, 6))
+        for seed in SEEDS:
+            with np.load(OUT / f"{seed}.npz") as d:
+                refs = list(d["gated_state"]) + list(d["before_targets"])
+                for i, ref in enumerate(refs):
+                    probes = d[stage + ("_state" if i < 6 else "_output")]
+                    for j, probe in enumerate(probes):
+                        expected[i, j] += len(set(ref) & set(probe)) / 30
+        np.testing.assert_allclose(matrices[key], expected / len(SEEDS))
+    np.testing.assert_allclose(matrices["after"][:6].diagonal(), 1)
+    diag = matrices["before"][:6].diagonal()
+    np.testing.assert_allclose([diag[:4].mean(), diag[4:].mean()], [0.90, 0.35])

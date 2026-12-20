@@ -31,7 +31,11 @@ The isolated fully plastic addition retained all six clean State sets in all fiv
 
 ## Reading the new figure
 
-In (a), compare State populations evoked by the same complete history before and after training, using intersection size divided by 30 within each seed. In (b), compare each Output with its two fixed target codes, then average scores across seeds. Only the /P/ endpoint for camp and final /S/ endpoint for campus are the intended word decisions. At /P/ the camp score stayed at 1 in all networks. At final /S/ the campus score rose from 0 to 30, 29, 27, 22 and 29 matching neurons out of 30, respectively. The mean overlap of 0.913 is distinct from classification accuracy. All five are unique wins because the disjoint target sets leave at most eight winners for any rival.
+Both panels show mean normalised overlap across five networks. Each column represents the entire phoneme history ending at that step. Each State row uses the corresponding post-extension population as its reference in both panels. The last two rows use fixed Output target codes. We divide each intersection by 30 within a network before averaging across networks.
+
+Panel (a)'s State diagonal measures preservation. Its mean is 0.90 for the four shared steps and 0.35 for the two suffix steps. Panel (b)'s State diagonal is 1 by construction. Terminal campus Output overlap rises from 0 to 0.91, with correct recognition in all five networks.
+
+Only the /P/ endpoint for camp and final /S/ endpoint for campus are the intended word decisions. At /P/ the camp score stayed at 1 in all networks. At final /S/ the campus score rose from 0 to 30, 29, 27, 22 and 29 matching neurons out of 30, respectively. The mean overlap of 0.913 is distinct from classification accuracy. All five are unique wins because the disjoint target sets leave at most eight winners for any rival.
 
 The new gated batch preserves all 30 final State neurons for 41100 and 3, 1, 5 and 5 for the other seeds. The [earlier captures](../artifacts/populations/) give 30, 3, 1, 5 and 3. The first four networks match across all six steps at both checkpoints. Seed 41500 differs even before training, with 0 of 51 untrained base histories identical versus 51 of 51 for each other seed. The precise initialisation discrepancy is unresolved. No seed has been dropped or replaced, and the new graph uses only the paired reruns.
 

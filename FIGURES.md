@@ -44,6 +44,10 @@ At session ten, both models recognized the two new labels perfectly. Old-label a
 
 ## 5 · History-dependent State populations and Output associations
 
-[phoneme_example.pdf](figures/phoneme_example.pdf) compares the same six histories within each of five networks before and after the eight-word extension block. The top panel shows the fraction of shared State neurons, including untrained suffix probes. The bottom panel shows mean overlap with two fixed Output codes. See the [audit](revision/CAMPUS_AUDIT.md) for controls, the training boundary and the [stored memberships](revision/results/campus_audit/).
+[phoneme_example.pdf](figures/phoneme_example.pdf) compares the same six histories within each of five networks before and after the eight-word extension block. Both panels show mean normalised overlap across five networks. Each column represents the entire phoneme history ending at that step. Each State row uses the corresponding post-extension population as its reference in both panels. The last two rows use fixed Output target codes. We divide each intersection by 30 within a network before averaging across networks.
+
+Panel (a)'s State diagonal measures preservation. Its mean is 0.90 for the four shared steps and 0.35 for the two suffix steps. Panel (b)'s State diagonal is 1 by construction. Terminal campus Output overlap rises from 0 to 0.91, with correct recognition in all five networks.
+
+See the [audit](revision/CAMPUS_AUDIT.md) for controls, the training boundary and the [stored memberships](revision/results/campus_audit/).
 
 The earlier single-word example is preserved in [the original capture](revision/results/campus_populations.npz). It tested only seed 41100 and added campus alone. The new figure uses a separate five-network rerun. Keep the original batch recognition percentages and new probe measurements explicitly distinguished.
