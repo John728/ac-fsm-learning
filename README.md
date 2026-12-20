@@ -1,5 +1,12 @@
 # Continual finite-state learning with interpretable neuronal assemblies
 
+**For the manuscript, start with [manuscript_figures.ipynb](manuscript_figures.ipynb).**
+It renders the five [TeX-ready PDFs](figures/) from tracked measurements.
+See [FIGURES.md](FIGURES.md) for data sources, protocols and interpretation.
+Run `python -m revision.manuscript` for PDF export alone.
+
+## Supporting experiments
+
 Open **[reviewer_audit.ipynb](reviewer_audit.ipynb)** for the final reviewer-by-reviewer
 audit and targeted checks: trained-core freezing, readout learning rate, gentler
 state-capacity learning, a two-symbol automaton, and a literal nested phoneme

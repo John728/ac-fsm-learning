@@ -1,0 +1,45 @@
+# Manuscript figures
+
+[Run this notebook](manuscript_figures.ipynb) from the repository root. Its five previews are rasterisations of the five vector files in [figures/](figures/). Use those PDFs directly with the existing TeX paths. Keep the spelling of `state_emergance.pdf` unless you also change the TeX. The older `paper.ipynb` is a historical reconstruction.
+
+With NumPy and Matplotlib installed, the following regenerates all five plots from tracked data.
+
+```bash
+python -m revision.manuscript
+```
+
+The notebook additionally uses Jupyter and Poppler's `pdftoppm`. The original per-run files for the sweeps in Figs. 2 and 4 are unavailable. Their archived summaries suffice for redraws. The newer five-pair controls are independent measurements. Keep their sample sizes and results separate.
+
+## 1 · Circuit
+
+[Core_Model.pdf](figures/Core_Model.pdf) shows all six fibres in [the model](revision/core.py). The State self-loop and delayed State input to Transition are distinct. Output receives the terminal Transition and State populations. No Output fibre returns to the core.
+
+## 2 · State readability
+
+[state_emergance.pdf](figures/state_emergance.pdf) uses the [archived aggregates](artifacts/published_summary.json) and [protocol](artifacts/reference/2026-09-22-prefix-state-emergence.md). The root is excluded from chance. Keep the three panels and the 15-run result at 64 states (0.964 same-state overlap, 57.5% direct readout).
+
+In a separate [five-pair check](revision/results/summary.json) at 64 states, eight symbols and k = 30, top-1 readout was 63.2%, 57.5% and 53.0% for State sizes 2,000, 4,000 and 8,000. The frozen random core scored 100% at each size. Clean decoding of previously encountered histories can therefore arise in a fixed circuit. These are top-1 results. The stricter unique-winner scores in the audit count ties as errors.
+
+## 3 · Single and successive additions
+
+[Continual_Extension.pdf](figures/Continual_Extension.pdf) replaces the former full-trajectory curve. The [prefix-gated record](artifacts/reference/2026-09-22-continual-extension-acquisition.md) contains the earlier 0.912 at r = 0.9. The [fully plastic record](artifacts/reference/2026-09-23-continual-extension-unfrozen.md) instead reports 0.619 for the full trajectory. Neither value estimates overlap restricted to the prefix.
+
+**Panels (a) and (b).** Run `python -m revision.branch_probe` with the simulator installed to rebuild [the per-position data](revision/branch_probe.json). Five network seeds (101 to 505 in increments of 101) each use eight 20-symbol sequences, alphabet size 12, six shuffled base epochs and ten independent additions from the same restored checkpoint. We train the entire extension until the first correct readout or 12 presentations. The matched random core keeps readout learning active. Candidates are the eight base labels initially and all nine after extension. Ties use the first maximum.
+
+For each position compare the parent before training with the new sequence after training. Average positions 1 through m for the prefix and m+1 through 20 for the suffix. Omit the prefix at m = 0. The full mean equals the two means weighted by segment length. Separately compare each of the eight old paths to itself before and after training. Average within each seed first. Shading denotes one sample SD across seeds.
+
+The plastic circuit acquired all 50 additions. Mean base accuracy was 80% before and 81% after, averaged over ratios and seeds. This measures aggregate accuracy and does not establish that the same items remained correct. At r = 0.9, prefix, suffix and old-path overlap were 0.622 ± 0.254, 0.040 ± 0.056 and 0.331 ± 0.104. The frozen comparison gave 1.000, 0.137 and 1.000, with perfect clean recognition. Exact shared-prefix recurrence with fixed weights follows from deterministic inference.
+
+**Panel (c).** A separate [stream study](revision/studies.py) from [the stored runs](revision/results/runs.json.gz) starts with eight length-20 sequences. Each session introduces two labels for 12 shuffled epochs without replay, including new root branches in sessions 1, 4, 7 and 10. The input codes are reserved in advance. The old cohort grows from 8 to 26 sequences. Accuracy weights labels equally. Overlap weights aligned positions equally, comparing each old trajectory with its first post-training record. Later cohorts can raise that average even if the original eight are forgotten.
+
+At session ten, both models recognized the two new labels perfectly. Old-label accuracy was 37.7 ± 4.2% with plasticity and 97.7 ± 2.1% with a frozen random core. Original-eight accuracy was 0% and 92.5%, respectively. Old-path overlap was 39.7 ± 0.7% and 100%. The schedules differ between (a) and (c), so their difference cannot be attributed solely to the number of sessions.
+
+## 4 · Corrupted input populations
+
+[robustness.pdf](figures/robustness.pdf) includes the [archived frozen control](artifacts/reference/2026-09-21-four-area-results.md). Shading denotes one reported SD. Three curves measure recognition. The fourth measures State overlap. With 20% random replacement, trained and frozen recognition were 88.3% and 32.9%. The separate whole-phoneme edit study favours edit-distance decoding. See [the study results](revision/SYNTHESIS.md) for those distinct perturbations.
+
+## 5 · A single lexical addition
+
+[phoneme_example.pdf](figures/phoneme_example.pdf) uses [recorded populations](revision/results/campus_populations.npz) from [the capture script](revision/capture_example.py). Both panels compare each successive prefix with the same six post-acquisition State populations and two fixed target codes. Dashed lines separate the four shared phonemes from the suffix. The horizontal line separates State from Output. Values are intersection size divided by 30.
+
+This is a separate single-addition illustration, seed 41100, 25 base epochs and 20 campus presentations. Both suffix populations were already evocable. Terminal campus target overlap rose from zero to one while the camp target remained readable at /P/. The example cannot demonstrate de novo suffix recruitment or estimate the eight-word batch average.

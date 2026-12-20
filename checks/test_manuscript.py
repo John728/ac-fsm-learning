@@ -1,0 +1,52 @@
+import json
+
+import numpy as np
+
+from revision.manuscript import NAMES, ROOT, branch_data, export, streams
+
+
+def test_matched_branch_probes():
+    rows = json.loads((ROOT / "revision/branch_probe.json").read_text())
+    keyed = {(r["seed"], r["beta"], r["m"]): r for r in rows}
+    assert len(keyed) == len(rows) == 100
+    for seed in (101, 202, 303, 404, 505):
+        base = np.random.default_rng(seed + 3000).integers(12, size=(8, 20))
+        for m in range(0, 20, 2):
+            plastic = keyed[seed, 0.003, m]
+            frozen = keyed[seed, 0, m]
+            assert plastic["extension"] == frozen["extension"]
+            assert np.flatnonzero(base[0] != plastic["extension"])[0] == m
+            assert np.all(np.array(frozen["old"]) == 1)
+            assert all(x == 1 for x in frozen["aligned"][:m])
+            for row in (plastic, frozen):
+                assert np.shape(row["old"]) == (8, 20)
+                assert len(row["aligned"]) == 20
+                assert row["epochs"] <= 12
+    groups = branch_data()
+    for beta, points in groups.items():
+        for point in points:
+            m = point["m"]
+            assert (point["prefix"] is None) == (m == 0)
+            prefix = point["prefix"][0] if m else 0
+            full = np.mean(
+                [r["aligned"] for r in rows if r["beta"] == beta and r["m"] == m]
+            )
+            assert np.isclose(full, (m * prefix + (20 - m) * point["suffix"][0]) / 20)
+
+
+def test_serial_pairs():
+    runs = streams()
+    for control in ("learned", "random"):
+        selected = [r for r in runs if r["configuration"]["control"] == control]
+        assert len(selected) == 5
+        assert all(len(r["sessions"]) == 10 for r in selected)
+    for seed in {r["configuration"]["seed"] for r in runs}:
+        a, b = [r for r in runs if r["configuration"]["seed"] == seed]
+        assert a["sequences"] == b["sequences"]
+
+
+def test_pdf_exports(tmp_path):
+    for index, name in enumerate(NAMES, 1):
+        path = export(index, tmp_path)
+        assert path.name == name + ".pdf"
+        assert path.read_bytes().startswith(b"%PDF-")

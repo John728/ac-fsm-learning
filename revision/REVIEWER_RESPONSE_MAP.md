@@ -19,11 +19,13 @@ The additional audit is specified in `AUDIT_PROTOCOL.md`; results are in
 
 ## Reviewer 1
 
-No specific written comments were supplied in the available source; the document
-records that the author already checked email/portal and contacted the journal.
-Respond to the general reference/exposition concerns through the focused related
-work and revised Methods. Do not invent an additional request or claim access to
-an unprovided attachment.
+Updated on 20 December after receipt of the detailed comments.
+See [the five-figure notebook](../manuscript_figures.ipynb) and [figure notes](../FIGURES.md).
+
+- Separate shared-prefix and post-branch overlap in Fig. 3(b). Show old paths before and after training as a third measurement. Replace the gated aggregate in the text and define the two segment denominators.
+- Track successive additions in Fig. 3(c). Explain the growing cohort and report the original eight separately.
+- Compare frozen random cores with trained readouts on both tasks. The notebook reports the size sweep and both single-addition conditions. Fig. 3(c) includes the frozen stream.
+- For convergence and loops, use the [suffix audit](AUDIT_SYNTHESIS.md) alongside R3.1. Histories ending in aa or baa share the aa population, and appending a preserves it within tested lengths. The observed four suffix populations refine the three-state solution. Native classification remains imperfect.
 
 ## Reviewer 2
 
