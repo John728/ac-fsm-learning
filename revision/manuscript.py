@@ -264,42 +264,46 @@ def extension():
         xlabel=r"Shared fraction $m/L$ in (a) and (b)",
     )
     b.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.32))
-    runs = streams()
-    for control, key, label, color, fmt in [
-        ("learned", "old", "Old accuracy", BLUE, "o-"),
-        ("random", "old", "Frozen old accuracy", GREY, "s--"),
-        ("learned", "original_preservation", "Old path overlap", TEAL, "^-."),
+    scores = schedule_scores()
+    for name, label, color, fmt in [
+        ("baseline", "Original rate", RED, "o-"),
+        ("core_1e-4", "Low fixed rate", BLUE, "s--"),
+        ("core_1e-4_inverse", "Decreasing rate", TEAL, "^-."),
+        ("frozen_random", "Frozen core", GREY, "x:"),
     ]:
-        arr = (
-            np.array(
-                [
-                    [
-                        s[key]["accuracy"] if key == "old" else s[key]
-                        for s in r["sessions"]
-                    ]
-                    for r in runs
-                    if r["configuration"]["control"] == control
-                ]
-            )
-            * 100
-        )
+        arr = 100 * scores[name]
         series(
-            c,
-            np.arange(1, 11),
-            np.c_[arr.mean(0), arr.std(0, ddof=1)],
-            label,
-            color,
-            fmt,
+            c, np.arange(11), np.c_[arr.mean(0), arr.std(0, ddof=1)], label, color, fmt
         )
     c.set_title("(c) Successive additions without replay", loc="left")
     c.set(
-        ylabel="Accuracy or overlap (%)",
-        ylim=(0, 108),
-        xticks=range(1, 11),
-        xlabel="Session (two additions each)",
+        ylabel="All seen, correct (%)",
+        ylim=(0, 110),
+        xticks=range(11),
+        xlabel="Session (0 = base training)",
     )
     c.legend(loc="upper center", ncol=2, bbox_to_anchor=(0.5, -0.27))
     return fig
+
+
+def schedule_scores():
+    """Strict accuracy including the initial eight labels at session zero."""
+    with gzip.open(ROOT / "revision/tuning_results/runs.json.gz") as f:
+        runs = json.load(f)["runs"]
+    scores = {}
+    for row in runs:
+        cfg = row["configuration"]
+        if (
+            cfg["stage"] != "confirmation"
+            or cfg["length"] != 20
+            or cfg["exposure"] != "stopped"
+        ):
+            continue
+        pair = (cfg["seed"], cfg["stream_seed"])
+        scores.setdefault(cfg["profile"]["name"], {})[pair] = [
+            row["base"]["strict"]
+        ] + [x["all"]["strict"] for x in row["sessions"]]
+    return {name: np.array([v[k] for k in sorted(v)]) for name, v in scores.items()}
 
 
 NAMES = (

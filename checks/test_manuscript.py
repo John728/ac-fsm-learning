@@ -50,3 +50,20 @@ def test_pdf_exports(tmp_path):
         path = export(index, tmp_path)
         assert path.name == name + ".pdf"
         assert path.read_bytes().startswith(b"%PDF-")
+
+
+def test_schedule_panel():
+    from revision.manuscript import schedule_scores
+
+    scores = schedule_scores()
+    assert all(x.shape == (5, 11) for x in scores.values())
+    np.testing.assert_array_equal(
+        scores["core_1e-4"][:, 0], scores["core_1e-4_inverse"][:, 0]
+    )
+    for key, hits in [
+        ("baseline", 55),
+        ("core_1e-4", 88),
+        ("core_1e-4_inverse", 127),
+        ("frozen_random", 140),
+    ]:
+        assert np.isclose(scores[key][:, -1].mean(), hits / 140)
